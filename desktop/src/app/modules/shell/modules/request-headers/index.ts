@@ -121,10 +121,10 @@ class ShellRequestHeaders {
         }
     }
     async resolve(requestUrl) {
-        const { apiOrigin, authOrigin, canonicalWebOrigin, clientPlatform, trafficLane, webOrigin } = this.context.current;
-        const isApiRequest = hasExactHttpsOrigin(requestUrl, apiOrigin) || hasExactSecureWebSocketOrigin(requestUrl, apiOrigin);
-        const isAuthRequest = Boolean(authOrigin && hasExactHttpsOrigin(requestUrl, authOrigin));
-        const isCanonicalWebRequest = hasExactHttpsOrigin(requestUrl, canonicalWebOrigin);
+        const { apiOrigin, authOrigin, canonicalWebOrigin, clientPlatform, trafficLane, webOrigin, localMode } = this.context.current;
+        const isApiRequest = hasExactHttpsOrigin(requestUrl, apiOrigin, localMode) || hasExactSecureWebSocketOrigin(requestUrl, apiOrigin, localMode);
+        const isAuthRequest = Boolean(authOrigin && hasExactHttpsOrigin(requestUrl, authOrigin, localMode));
+        const isCanonicalWebRequest = hasExactHttpsOrigin(requestUrl, canonicalWebOrigin, localMode);
         let clientHeaders = {};
         if (isApiRequest || utils_hasExactOrigin(requestUrl, webOrigin)) {
             clientHeaders = {

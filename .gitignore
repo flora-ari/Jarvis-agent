@@ -25,6 +25,22 @@ _backup/
 _tools/
 /recovery/
 
+# startup investigation: keep reusable checks, not extracted applications or run state
+/desktop/build/
+/diagnostics/original-evidence/
+/diagnostics/integration/run-*/
+/diagnostics/desktop-startup/probe-run-*/
+/diagnostics/desktop-startup/fixture-*/
+/diagnostics/backend-startup/*result.json
+/diagnostics/backend-startup/*.txt
+/diagnostics/backend-startup/*coverage*.json
+/diagnostics/backend-startup/*cleanup*.json
+/diagnostics/backend-startup/REPORT.md
+/diagnostics/backend-startup/LOCAL_AUTH_TDD.md
+/diagnostics/desktop-startup/investigation.md
+/diagnostics/desktop-startup/local-login-implementation.md
+/diagnostics/STARTUP-COORDINATION.md
+
 # OS/editor
 .DS_Store
 Thumbs.db

@@ -18,28 +18,49 @@
 
 ### 1. 启动后端服务
 
-```bash
-cd server
-npm install
-npm start
+使用 Node.js 24 或更新版本。首次使用先参考 `server/.env.example` 创建本地 `server/.env.local`，填写自己的 `LOCAL_ACCOUNT`、`LOCAL_PASSWORD` 和随机 `LOCAL_JWT_SECRET`；已有配置不要覆盖。**本地登录不需要手机号、短信验证码或原云账号。** 模型密钥可在需要聊天时另行配置。
+
+在仓库根目录执行：
+
+```powershell
+npm --prefix server install
+```
+
+```powershell
+npm --prefix server start
 ```
 
 默认监听端口：
-- `127.0.0.1:8788`：认证服务（账号密码登录）
-- `127.0.0.1:8787`：核心 API 与 WebSocket `/ws`
+- `127.0.0.1:8788`：账号密码认证；健康检查 `/api/auth/ok`
+- `127.0.0.1:8787`：核心 API 与 WebSocket `/ws`；健康检查 `/health`
 
 详细配置与接口说明见 [`server/README.md`](server/README.md)。
 
-### 2. 构建桌面端
+### 2. 构建并启动桌面端
 
-```bash
-cd desktop
-npm install
-npm run build
-node scripts/prepare-runtime.mjs
+在仓库根目录执行：
+
+```powershell
+npm --prefix desktop install
 ```
 
-构建产物输出至 `desktop/dist/`（包含主进程、preload 与 Web 运行时宿主），执行 `prepare-runtime.mjs` 后可在 `desktop/dev-runtime/` 中启动开发运行时。
+```powershell
+npm --prefix desktop run build
+```
+
+```powershell
+node desktop/scripts/prepare-runtime.mjs
+```
+
+```powershell
+& ".\desktop\dev-runtime\TodayCN.runtime.exe"
+```
+
+准备脚本默认复用**当前项目** `desktop/dev-runtime/` 的完整运行时，校验资源后可逆替换应用 payload，并保留旧副本。生成的开发副本默认启用本地账号密码页、使用独立的 `Jarvis Agent Local-<项目标识>` 用户目录，并关闭自动更新；不修改原安装或源包的云配置默认值。不要用 `TodayCN.exe` 更新启动器或裸 `electron .` 替代此运行时。
+
+**资源前提：** Electron 外壳、Windows Native Host、Web runtime ASAR 和已恢复的预构建页面不随 Git 上传。当前机器已有的资源可复用；新目录/新机器须自行准备有权使用的完整本地资源。没有运行时外壳时，脚本要求显式安装版本目录；资源不全会先报错，不会删除旧应用。仅 `npm run build` 不代表整个上游产品及二进制都已从源码重建。
+
+本地模式、临时端点覆盖及详细说明见 [`docs/SETUP.md`](docs/SETUP.md)；本轮测试范围与限制见 [`docs/VALIDATION.md`](docs/VALIDATION.md)。
 
 ### 3. 启动微信消息桥 / ClawBot（可选）
 

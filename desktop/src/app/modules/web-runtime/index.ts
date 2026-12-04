@@ -1,3 +1,8 @@
+import { join } from 'node:path';
+import { localLoginResponse } from '../local-login/index.mjs';
+import { forwardLocalApiRequest } from '../local-api/index.mjs';
+import { resolveLocalApiTarget } from '../local-api/utils.mjs';
+import { cloudAccountProfiles } from '../../../consts/account';
 import { isDesktopSceneParentOrigin } from './modules/runtime-host/utils';
 import { base_RuntimeEnvironment } from '../../../../packages/platform-interface/contract/base';
 import { DESKTOP_WEB_RUNTIME_ENDPOINTS } from './consts';
@@ -525,7 +530,39 @@ class DesktopWebRuntime {
             throw new Error('The HTTP protocol already has a handler in the Desktop browser session.');
         }
         browserProtocol.handle('http', this.handleProtocolRequest);
+        if (this.configuration.localMode.enabled) {
+            if (browserProtocol.isProtocolHandled('https')) throw new Error('The local Desktop HTTPS adapter already has a handler.');
+            browserProtocol.handle('https', async request=>{
+                const local = await this.forwardLocalApi(request);
+                if (local) return local;
+                const headers = new Headers(request.headers);
+                for (const name of [...headers.keys()]) {
+                    if (name === 'authorization' || name === 'cookie' || name.startsWith('x-today-desktop-')) headers.delete(name);
+                }
+                return await external_electron_.net.fetch(request, { bypassCustomProtocolHandlers: true, credentials: 'omit', redirect: 'manual', headers });
+            });
+        }
         this.protocolHandled = true;
+    }
+    async forwardLocalApi(request) {
+        const local = this.configuration.localMode;
+        if (!local.enabled) return undefined;
+        const logicalOrigin = this.endpoint?.origin ?? this.teardownOrigin ?? DESKTOP_WEB_RUNTIME_ENDPOINTS[base_RuntimeEnvironment.Production].origin;
+        const legacyApiOrigins = [...new Set([
+            ...Object.values(cloudAccountProfiles).map(profile=>new URL(profile.apiBaseUrl).origin),
+            // Verified destinations of the shipped /api/cloud and /api/cloud-cn rewrites.
+            'https://api.todayai.cn'
+        ])];
+        if (!resolveLocalApiTarget(request.url, local, logicalOrigin, legacyApiOrigins)) return undefined;
+        if (!this.ready || !this.endpoint) return new Response('The local Desktop API adapter is unavailable.', { status: 503 });
+        return await forwardLocalApiRequest(request, {
+            local, logicalOrigin, legacyApiOrigins,
+            account: this.nodeAdapter.sei.account,
+            appVersion: this.configuration.application.getVersion(),
+            clientPlatform: this.nodeAdapter.sei.account.runtimeSnapshot.clientPlatform,
+            language: await this.requestLanguage.get(),
+            trafficLane: this.nodeAdapter.sei.preferences.trafficLane.value
+        });
     }
     async forwardRuntimeRequest(request, token) {
         const requestUrl = new URL(request.url);
@@ -668,6 +705,17 @@ class DesktopWebRuntime {
             const endpoint = this.endpoint;
             const token = this.token;
             const requestUrl = new URL(request.url);
+            if (this.configuration.localMode.enabled) {
+                if (this.ready && endpoint) {
+                    const page = await localLoginResponse(request, {
+                        enabled: true, origin: endpoint.origin,
+                        directory: join(this.configuration.application.getAppPath(), 'dist', 'pages', 'local-login')
+                    });
+                    if (page) return page;
+                }
+                const localApi = await this.forwardLocalApi(request);
+                if (localApi) return localApi;
+            }
             if (this.ready && requestUrl.origin === this.sceneParentOrigin) {
                 const systemPreview = await this.systemFilePreview.fetch(request, async (fileRequest)=>await this.fileCache.fetch(fileRequest, async ()=>await this.forwardDevelopmentRequest(fileRequest)));
                 if (systemPreview) {

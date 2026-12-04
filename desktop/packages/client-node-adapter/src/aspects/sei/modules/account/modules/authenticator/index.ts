@@ -33,6 +33,12 @@ class DefaultAccountAuthenticator {
         }
         return provider;
     }
+    async verifyLocalCredentials(params) {
+        if (!this.config.current.localAuthEnabled) {
+            throw interface_error_InterfaceError(base_InterfaceErrorCode.Unsupported, 'Local account login is not enabled.');
+        }
+        return await this.candidate.verifyLocalCredentials(params);
+    }
     constructor(){
         this.signInWithOAuth = async (providerId)=>{
             try {

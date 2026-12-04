@@ -1,3 +1,4 @@
+import { isLoopbackHostname } from '../../../../../consts/local-mode.mjs';
 import { AUTHORITATIVE_HEADER_NAMES } from './consts';
 
 
@@ -9,20 +10,20 @@ const utils_hasExactOrigin = (value, expectedOrigin)=>{
         return false;
     }
 };
-const hasExactHttpsOrigin = (value, expectedOrigin)=>{
+const hasExactHttpsOrigin = (value, expectedOrigin, localMode = false)=>{
     try {
         const url = new URL(value);
         const expected = new URL(expectedOrigin);
-        return url.protocol === 'https:' && expected.protocol === 'https:' && url.origin === expected.origin;
+        return !url.username && !url.password && url.origin === expected.origin && (url.protocol === 'https:' && expected.protocol === 'https:' || localMode && url.protocol === 'http:' && expected.protocol === 'http:' && isLoopbackHostname(expected.hostname));
     } catch  {
         return false;
     }
 };
-const hasExactSecureWebSocketOrigin = (value, expectedOrigin)=>{
+const hasExactSecureWebSocketOrigin = (value, expectedOrigin, localMode = false)=>{
     try {
         const url = new URL(value);
         const expected = new URL(expectedOrigin);
-        return url.protocol === 'wss:' && expected.protocol === 'https:' && url.host === expected.host;
+        return !url.username && !url.password && url.host === expected.host && (url.protocol === 'wss:' && expected.protocol === 'https:' || localMode && url.protocol === 'ws:' && expected.protocol === 'http:' && isLoopbackHostname(expected.hostname));
     } catch  {
         return false;
     }

@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:jarvis-agent:local-auth:v1",
+  "title": "Self-hosted username/password login v1",
+  "description": "Local credentials only; no phone number, SMS or original-cloud authorization is involved. Passwords are never normalized, echoed or logged.",
+  "x-operation": {
+    "method": "POST",
+    "path": "/api/auth/sign-in/username",
+    "successStatus": 200,
+    "request": "#/$defs/request",
+    "response": "#/$defs/response",
+    "errors": {
+      "400": "INVALID_ARGUMENT",
+      "401": "INVALID_CREDENTIALS",
+      "405": "METHOD_NOT_ALLOWED",
+      "429": "TOO_MANY_ATTEMPTS",
+      "503": "LOCAL_AUTH_NOT_CONFIGURED"
+    },
+    "session": "The returned opaque token is a better-auth-session credential. Use the existing get-session and token exchanges with this credential; anonymous reads must not create sessions when local credentials are configured."
+  },
+  "$defs": {
+    "request": {
+      "type": "object",
+      "required": ["username", "password"],
+      "additionalProperties": false,
+      "properties": {
+        "username": { "type": "string", "minLength": 1, "maxLength": 128, "description": "Trim leading/trailing whitespace only; preserve internal characters and case. Not an E.164 number." },
+        "password": { "type": "string", "minLength": 1, "maxLength": 4096, "description": "Preserve every character, including leading/trailing whitespace." }
+      }
+    },
+    "response": {
+      "type": "object",
+      "required": ["token", "user"],
+      "additionalProperties": false,
+      "properties": {
+        "token": { "type": "string", "minLength": 1, "maxLength": 16384 },
+        "user": {
+          "type": "object",
+          "required": ["id"],
+          "properties": { "id": { "type": "string", "minLength": 1 } },
+          "additionalProperties": true
+        }
+      }
+    },
+    "error": {
+      "type": "object",
+      "required": ["code", "message"],
+      "additionalProperties": false,
+      "properties": {
+        "code": { "enum": ["INVALID_ARGUMENT", "INVALID_CREDENTIALS", "METHOD_NOT_ALLOWED", "TOO_MANY_ATTEMPTS", "LOCAL_AUTH_NOT_CONFIGURED"] },
+        "message": { "type": "string", "minLength": 1 }
+      }
+    }
+  }
+}

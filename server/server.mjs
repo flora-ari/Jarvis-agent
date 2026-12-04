@@ -333,7 +333,11 @@ const JWT_SECRET = process.env.LOCAL_JWT_SECRET ?? 'today-local-dev-secret'
 const LOGIN_CODE = process.env.LOGIN_CODE ?? ''
 const LOCAL_ACCOUNT = (process.env.LOCAL_ACCOUNT ?? '').trim()
 const LOCAL_PASSWORD = process.env.LOCAL_PASSWORD ?? ''
-const REQUIRE_AUTH = process.env.REQUIRE_AUTH === 'true'
+// Even partial local credential configuration must disable anonymous issuance.
+const LOCAL_AUTH_CONFIGURED = Boolean(process.env.LOCAL_ACCOUNT || LOCAL_PASSWORD)
+// Local credentials secure API/WS by default. Only explicit false opts into
+// anonymous API/WS development access; empty/invalid flags do not weaken it.
+const REQUIRE_AUTH = process.env.REQUIRE_AUTH === 'false' ? false : LOCAL_AUTH_CONFIGURED || process.env.REQUIRE_AUTH === 'true'
 const COOKIE_SECURE = process.env.COOKIE_SECURE === 'true'
 const IP_ALLOWLIST = process.env.IP_ALLOWLIST === 'true'
 const HEALTH_DEMO = process.env.HEALTH_DEMO === 'true'
@@ -355,6 +359,11 @@ function normalizeIp(value) {
 function requestIp(req) {
   // nginx sets X-Real-IP from the TCP peer; never trust a client-supplied XFF.
   return normalizeIp(req.headers['x-real-ip'] || req.socket?.remoteAddress || '')
+}
+function loginAttemptKey(req) {
+  // Local password attempts must not trust spoofable forwarding headers.
+  // Keep requestIp's reverse-proxy allowlist semantics unchanged elsewhere.
+  return LOCAL_AUTH_CONFIGURED ? normalizeIp(req.socket?.remoteAddress || '') : requestIp(req)
 }
 function allowIp(ip) {
   const normalized = normalizeIp(ip)
@@ -399,16 +408,51 @@ try {
     }
   }
 } catch { /* first boot */ }
+// Provenance is separate so old session tuples are preserved, not silently
+// upgraded. The generation is keyed by the existing JWT secret and encodes
+// configuration boundaries unambiguously without storing password material.
+const SESSION_AUTH_FILE = path.join(DATA_DIR, 'session-auth-generations.json')
+const LOCAL_CREDENTIAL_GENERATION = crypto.createHmac('sha256', JWT_SECRET)
+  .update(JSON.stringify(['local-password-session-v1', LOCAL_ACCOUNT, LOCAL_PASSWORD, LOGIN_CODE]))
+  .digest('hex')
+const sessionAuthGenerations = new Map()
+try {
+  const raw = JSON.parse(fs.readFileSync(SESSION_AUTH_FILE, 'utf8'))
+  if (Array.isArray(raw)) {
+    for (const row of raw) {
+      if (Array.isArray(row) && row.length === 2 && typeof row[0] === 'string' && typeof row[1] === 'string' && /^[0-9a-f]{64}$/u.test(row[1])) sessionAuthGenerations.set(row[0], row[1])
+    }
+  }
+} catch { /* missing or invalid provenance fails closed in local password mode */ }
+function persistSessionAuthGenerations() {
+  const temporary = `${SESSION_AUTH_FILE}.${crypto.randomUUID()}.tmp`
+  try {
+    fs.writeFileSync(temporary, JSON.stringify([...sessionAuthGenerations]), { mode: 0o600, flag: 'wx', flush: true })
+    fs.renameSync(temporary, SESSION_AUTH_FILE)
+  } finally {
+    try { fs.unlinkSync(temporary) } catch (error) { if (error.code !== 'ENOENT') throw error }
+  }
+}
 function persistSessions() {
   try { fs.writeFileSync(SESSION_FILE, JSON.stringify([...sessions])) } catch { /* ignore */ }
 }
-function issueSessionToken() {
+function issueSessionToken(passwordVerified = false) {
   const token = crypto.randomBytes(32).toString('base64url')
   sessions.set(token, Date.now() + 30 * 86400000)
   if (sessions.size > 200) {
     for (const [key, exp] of sessions) if (exp < Date.now()) sessions.delete(key)
   }
   persistSessions()
+  if (passwordVerified) {
+    sessionAuthGenerations.set(token, LOCAL_CREDENTIAL_GENERATION)
+    try { persistSessionAuthGenerations() }
+    catch {
+      sessionAuthGenerations.delete(token)
+      sessions.delete(token)
+      persistSessions()
+      throw new Error('Unable to persist authenticated session')
+    }
+  }
   return token
 }
 function validSessionToken(token) {
@@ -479,12 +523,24 @@ function tokenFromRequest(req) {
   if (bearer) return bearer
   const cookie = req.headers.cookie ?? ''
   const match = cookie.match(/(?:^|;\s*)better-auth\.session_token=([^;]+)/u)
-  return match ? decodeURIComponent(match[1]) : ''
+  try { return match ? decodeURIComponent(match[1]) : '' } catch { return '' }
+}
+
+function validPasswordSessionToken(token) {
+  return Boolean(LOCAL_ACCOUNT && LOCAL_PASSWORD) && validSessionToken(token) &&
+    sessionAuthGenerations.get(token) === LOCAL_CREDENTIAL_GENERATION
 }
 
 function isAuthorized(req) {
   const token = tokenFromRequest(req)
-  return Boolean(verifyJwt(token)) || validSessionToken(token)
+  return Boolean(verifyJwt(token)) || (LOCAL_AUTH_CONFIGURED ? validPasswordSessionToken(token) : validSessionToken(token))
+}
+
+function authSessionAllowed(req) {
+  // Local mode needs a revocable session verified against this credential
+  // generation, never an old anonymous session, API JWT or allowlisted IP.
+  if (LOCAL_AUTH_CONFIGURED) return validPasswordSessionToken(tokenFromRequest(req))
+  return !LOGIN_CODE || isAuthorized(req)
 }
 
 function sessionCookie(token) {
@@ -1328,8 +1384,41 @@ async function handleAuth(req, res, url) {
   let body = {}
   try { body = raw ? JSON.parse(raw) : {} } catch { body = { raw } }
 
+  if (p === '/api/auth/sign-in/username') {
+    if (req.method !== 'POST') {
+      return send(res, 405, { code: 'METHOD_NOT_ALLOWED', message: 'Use POST for username sign-in' }, { ...headers, allow: 'POST' })
+    }
+    // HTTP payload contract: contracts/local-auth.schema.json.
+    const validBody = body !== null && typeof body === 'object' && !Array.isArray(body) &&
+      Object.keys(body).length === 2 && Object.hasOwn(body, 'username') && Object.hasOwn(body, 'password') &&
+      typeof body.username === 'string' && typeof body.password === 'string' &&
+      [...body.username].length >= 1 && [...body.username].length <= 128 && body.username.trim().length > 0 &&
+      [...body.password].length >= 1 && [...body.password].length <= 4096
+    if (!validBody) {
+      return send(res, 400, { code: 'INVALID_ARGUMENT', message: 'Provide a username and password' }, headers)
+    }
+    if (!LOCAL_ACCOUNT || !LOCAL_PASSWORD) {
+      return send(res, 503, { code: 'LOCAL_AUTH_NOT_CONFIGURED', message: 'Local account sign-in is not configured' }, headers)
+    }
+    const ip = requestIp(req)
+    const attemptKey = loginAttemptKey(req)
+    if (loginRateLimited(attemptKey)) {
+      return send(res, 429, { code: 'TOO_MANY_ATTEMPTS', message: 'Too many attempts' }, headers)
+    }
+    const suppliedPassword = Buffer.from(body.password, 'utf8')
+    const expectedPassword = Buffer.from(LOCAL_PASSWORD, 'utf8')
+    const passwordOk = suppliedPassword.length === expectedPassword.length && crypto.timingSafeEqual(suppliedPassword, expectedPassword)
+    if (body.username.trim() !== LOCAL_ACCOUNT || !passwordOk) {
+      recordLoginFailure(attemptKey)
+      return send(res, 401, { code: 'INVALID_CREDENTIALS', message: 'Invalid username or password' }, headers)
+    }
+    loginAttempts.delete(attemptKey)
+    allowIp(ip)
+    const sessionToken = issueSessionToken(true)
+    return send(res, 200, { token: sessionToken, user: USER }, { ...headers, 'set-cookie': sessionCookie(sessionToken) })
+  }
   if (p === '/api/auth/get-session') {
-    if (LOGIN_CODE && !isAuthorized(req)) {
+    if (!authSessionAllowed(req)) {
       return send(res, 401, { error: 'unauthorized', message: 'Login required' }, headers)
     }
     allowIp(requestIp(req))
@@ -1339,13 +1428,13 @@ async function handleAuth(req, res, url) {
       user: USER,
       session: {
         id: 'local-session', token: sessionToken, userId: USER.id,
-        expiresAt: new Date(Date.now() + 30 * 86400000).toISOString(),
+        expiresAt: new Date(sessions.get(sessionToken)).toISOString(),
         createdAt: now(), updatedAt: now(), ipAddress: requestIp(req) || '127.0.0.1', userAgent: 'today-local',
       },
     }, { ...headers, 'set-cookie': sessionCookie(sessionToken) })
   }
   if (p === '/api/auth/token') {
-    if (LOGIN_CODE && !isAuthorized(req)) {
+    if (!authSessionAllowed(req)) {
       return send(res, 401, { error: 'unauthorized', message: 'Login required' }, headers)
     }
     allowIp(requestIp(req))
@@ -1356,21 +1445,22 @@ async function handleAuth(req, res, url) {
   }
   if (p === '/api/auth/phone-number/verify' || p === '/api/auth/sign-in/phone-number') {
     const ip = requestIp(req)
-    if (loginRateLimited(ip)) {
+    const attemptKey = loginAttemptKey(req)
+    if (loginRateLimited(attemptKey)) {
       return send(res, 429, { code: 'TOO_MANY_ATTEMPTS', message: 'Too many attempts' }, headers)
     }
     const normalizeAccount = (value) => String(value ?? '').replace(/\s+/gu, '').replace(/^\+?86(?=\D)/u, '')
     const account = normalizeAccount(body?.phoneNumber ?? body?.account ?? body?.identifier ?? '')
     const password = String(body?.code ?? body?.password ?? '')
     const accountOk = LOCAL_ACCOUNT && LOCAL_PASSWORD && account === normalizeAccount(LOCAL_ACCOUNT) && password === LOCAL_PASSWORD
-    const codeOk = LOGIN_CODE && password === LOGIN_CODE
+    const codeOk = !LOCAL_AUTH_CONFIGURED && LOGIN_CODE && password === LOGIN_CODE
     if (!accountOk && !codeOk) {
-      recordLoginFailure(ip)
+      recordLoginFailure(attemptKey)
       return send(res, 400, { code: 'INVALID_OTP', message: 'Invalid account or password' }, headers)
     }
-    loginAttempts.delete(ip)
+    loginAttempts.delete(attemptKey)
     allowIp(ip)
-    const sessionToken = issueSessionToken()
+    const sessionToken = issueSessionToken(Boolean(accountOk))
     return send(res, 200, { token: sessionToken, user: USER }, {
       ...headers,
       'set-cookie': sessionCookie(sessionToken),
@@ -1379,6 +1469,9 @@ async function handleAuth(req, res, url) {
   if (p === '/api/auth/sign-out' || p === '/api/auth/sign-out/phone-number') {
     const token = tokenFromRequest(req)
     if (token && sessions.delete(token)) persistSessions()
+    if (token && sessionAuthGenerations.delete(token)) {
+      try { persistSessionAuthGenerations() } catch { throw new Error('Unable to persist session revocation') }
+    }
     return send(res, 200, { success: true }, { ...headers, 'set-cookie': 'better-auth.session_token=; Path=/; Max-Age=0' })
   }
   if (p === '/api/auth/ok') return send(res, 200, { ok: true }, headers)

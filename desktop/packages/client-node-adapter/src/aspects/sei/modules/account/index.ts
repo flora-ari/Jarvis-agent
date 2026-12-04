@@ -138,6 +138,10 @@ class AccountShellService {
             throw interface_error_InterfaceError(error, 'The phone verification code could not be requested.');
         }
     }
+    async verifyLocalCredentials(params) {
+        await this.initializer.run();
+        await this.login.signIn(()=>this.authenticator.verifyLocalCredentials(params));
+    }
     async verifyPhoneCode(params) {
         const { code, phoneNumber } = params;
         await this.initializer.run();

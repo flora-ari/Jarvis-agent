@@ -1,3 +1,4 @@
+import { parseLocalOrigin, isLoopbackHostname } from '../../../../../../../../../src/consts/local-mode.mjs';
 import { accountConfigurationError } from './diagnostics';
 import { base_InterfaceErrorCode } from '../../../../../../../../platform-interface/contract/base';
 import { NATIVE_REDIRECT_PROTOCOLS } from '../authenticator/consts';
@@ -95,19 +96,28 @@ const resolveAccountAuthenticatorProfile = (profile, environment, clientPlatform
     const apiBaseUrl = normalizeHttpsUrl(configuredApiBaseUrl, 'apiBaseUrl', true);
     const webOrigin = normalizeHttpsUrl(configuredWebOrigin, 'webOrigin', true);
     const webSessionMirrorOrigin = normalizeLocalWebOrigin(configuredWebSessionMirrorOrigin);
+    const localAuthEnabled = profile.localAuthEnabled === true;
+    if (localAuthEnabled) {
+        parseLocalOrigin(authBaseUrl, 'Local Auth');
+        parseLocalOrigin(apiBaseUrl, 'Local API');
+        if (parseLocalOrigin(webOrigin, 'Local canonical Web') !== apiBaseUrl) {
+            throw accountConfigurationError(base_InterfaceErrorCode.InvalidArgument, 'Local canonical Web origin must match the API origin.', 'webOrigin', 'local_origin');
+        }
+    }
     const authHost = new URL(authBaseUrl).hostname;
     const webHost = new URL(webOrigin).hostname;
     const authCookieDomains = [
-        ...new Set(configuredAuthCookieDomains.map(normalizeCookieDomain))
+        ...new Set(configuredAuthCookieDomains.map(value=>localAuthEnabled && isLoopbackHostname(value.trim().toLowerCase()) ? value.trim().toLowerCase() : normalizeCookieDomain(value)))
     ];
     if (!authCookieDomains.includes(webHost)) {
         throw accountConfigurationError(base_InterfaceErrorCode.InvalidArgument, 'Account Cookie domains must include the Web origin.', 'authCookieDomains', 'web_domain');
     }
-    if (authCookieDomains.some((domain)=>!isTrustedCookieDomain(domain, authHost, webHost))) {
+    if (authCookieDomains.some((domain)=>!(localAuthEnabled && isLoopbackHostname(domain) && [authHost, webHost].includes(domain)) && !isTrustedCookieDomain(domain, authHost, webHost))) {
         throw accountConfigurationError(base_InterfaceErrorCode.InvalidArgument, 'Account Cookie domains must belong to the Auth or Web origin.', 'authCookieDomains', 'trusted_domain');
     }
     return {
         environment,
+        ...(localAuthEnabled ? { localAuthEnabled: true } : {}),
         authBaseUrl,
         apiBaseUrl,
         webOrigin,

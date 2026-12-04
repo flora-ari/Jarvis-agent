@@ -31,6 +31,7 @@ class ShellWebContext {
         const webOrigin = normalizeOrigin(configuredOrigin);
         const webUrl = new URL((/* inlined export .TODAY_WEB_PATH */"/today"), `${webOrigin}/`).href;
         return {
+            localMode: this.configuration.localMode.enabled,
             apiOrigin: normalizeOrigin(apiBaseUrl),
             authOrigin: normalizeOrigin(account_ACCOUNT_CONFIG[environment].authBaseUrl),
             canonicalWebOrigin,

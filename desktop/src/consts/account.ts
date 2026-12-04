@@ -1,3 +1,5 @@
+import { DESKTOP_LOCAL_RUNTIME } from './local-runtime';
+import { applyDesktopLocalProfiles } from './local-mode.mjs';
 import { DESKTOP_CLOUD_PUBLIC_CONFIG_DEFAULTS } from './cloud-public-config';
 import { base_RuntimeEnvironment } from '../../packages/platform-interface/contract/base';
 import { DESKTOP_WEB_RUNTIME_ORIGINS } from './web-runtime';
@@ -17,7 +19,7 @@ const resolveAuthCookieDomains = (baseDomain, webOrigin)=>{
         hostname
     ];
 };
-const account_ACCOUNT_CONFIG = {
+const cloudAccountProfiles = {
     [base_RuntimeEnvironment.Development]: {
         apiBaseUrl: cloudConfig.dev.apiBaseUrl,
         audience: cloudConfig.dev.tokenAudience,
@@ -52,4 +54,6 @@ const account_ACCOUNT_CONFIG = {
 
 ;
 
-export { OAUTH_REDIRECT_URI, cloudConfig, resolveAuthCookieDomains, account_ACCOUNT_CONFIG };
+const account_ACCOUNT_CONFIG = applyDesktopLocalProfiles(cloudAccountProfiles, DESKTOP_LOCAL_RUNTIME);
+
+export { OAUTH_REDIRECT_URI, cloudConfig, resolveAuthCookieDomains, account_ACCOUNT_CONFIG, cloudAccountProfiles };

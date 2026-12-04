@@ -65,7 +65,12 @@ const buildDesktopWebRuntimeEnvironment = (endpoint, profile)=>({
         NEXT_PUBLIC_TOKEN_AUDIENCE: profile.audience,
         NEXT_TELEMETRY_DISABLED: '1',
         NODE_ENV: 'production',
-        OIDC_INTERNAL_AUTHORITY: profile.authBaseUrl
+        OIDC_INTERNAL_AUTHORITY: profile.authBaseUrl,
+        ...(profile.localAuthEnabled ? {
+            TODAY_DESKTOP_LOCAL_MODE: '1',
+            TODAY_LOCAL_API_ORIGIN: profile.apiBaseUrl,
+            TODAY_LOCAL_AUTH_ORIGIN: profile.authBaseUrl
+        } : {})
     });
 const takeDesktopWebRuntimeTextPrefix = (value, maxBytes = (/* inlined export .DESKTOP_WEB_RUNTIME_DIAGNOSTIC_TEXT_MAX_BYTES */8192))=>{
     const bytes = Buffer.from(value);

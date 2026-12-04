@@ -1,3 +1,4 @@
+import { AccountLocalCredentialsClient } from '../local-credentials/index';
 import { interface_error_InterfaceError } from '../../../../../../../../base/interface-error/index';
 import { base_InterfaceErrorCode } from '../../../../../../../../../../platform-interface/contract/base';
 import { AccountConfig } from '../../../configuration/index';
@@ -22,6 +23,24 @@ import * as __wp_8474 from 'node:events';
 
 
 class AccountCandidateFlow {
+    async verifyLocalCredentials(value) {
+        const session = await this.sessions.create();
+        let stagedToken;
+        try {
+            const result = await this.localCredentials.verify(session.fetch, value);
+            stagedToken = result.token;
+            const sessionIdentity = await this.auth.readSessionIdentity(session.fetch);
+            const candidate = await this.complete(result.token, (refreshed)=>{ stagedToken = refreshed; });
+            this.assertMatchingIdentity(sessionIdentity, candidate.user);
+            this.assertMatchingIdentity({ userId: result.userId }, candidate.user);
+            return candidate;
+        } catch (error) {
+            await this.revocation.revokeOtpCandidate(session, stagedToken);
+            throw interface_error_InterfaceError(error);
+        } finally {
+            await this.revocation.dispose(session);
+        }
+    }
     async verifyEmailCode(email, code) {
         const session = await this.sessions.create();
         let stagedToken;
@@ -112,6 +131,10 @@ __decorate([
     inject(AccountRevocation),
     __metadata("design:type", typeof AccountRevocation === "undefined" ? Object : AccountRevocation)
 ], AccountCandidateFlow.prototype, "revocation", void 0);
+__decorate([
+    inject(AccountLocalCredentialsClient),
+    __metadata('design:type', AccountLocalCredentialsClient)
+], AccountCandidateFlow.prototype, 'localCredentials', void 0);
 AccountCandidateFlow = __decorate([
     injectable()
 ], AccountCandidateFlow);

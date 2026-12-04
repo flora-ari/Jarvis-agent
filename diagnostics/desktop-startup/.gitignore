@@ -1,0 +1,3 @@
+# Disposable fixtures and isolated Electron probe outputs (may contain generated bundles/profile data).
+fixture-*/
+probe-run-*/

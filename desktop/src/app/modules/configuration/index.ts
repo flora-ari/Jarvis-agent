@@ -1,3 +1,5 @@
+import { DESKTOP_LOCAL_RUNTIME } from '../../../consts/local-runtime';
+import { localProfileName } from '../../../consts/local-mode.mjs';
 import { base_RuntimeEnvironment } from '../../../../packages/platform-interface/contract/base';
 import { account_ACCOUNT_CONFIG } from '../../../consts/account';
 import { resolveLinuxDesktopFileName } from './utils';
@@ -36,6 +38,9 @@ import { inject, injectable } from 'inversify';
 
 
 class DesktopConfiguration {
+    get localMode() {
+        return DESKTOP_LOCAL_RUNTIME;
+    }
     get accountConfig() {
         const { environmentOverride, localWebOrigin } = this.current.launchOptions;
         if (localWebOrigin) {
@@ -87,7 +92,7 @@ class DesktopConfiguration {
     }
     resolveLogsConfig(demoActive) {
         const { buildEnvironment, launchOptions, platform, releaseRegion } = this.current;
-        return {
+        const resolved = {
             ...resolveClientNodeLogsConfig({
                 demoActive,
                 appVersion: this.application.getVersion(),
@@ -114,6 +119,12 @@ class DesktopConfiguration {
                 [base_RuntimeEnvironment.Production]: account_ACCOUNT_CONFIG[base_RuntimeEnvironment.Production].apiBaseUrl
             }
         };
+        if (DESKTOP_LOCAL_RUNTIME.enabled) {
+            delete resolved.postHog;
+            delete resolved.postHogShadow;
+            delete resolved.sentry;
+        }
+        return resolved;
     }
     get preferencesRuntime() {
         const { buildEnvironment, launchOptions, releaseRegion, settingsPath } = this.current;
@@ -153,6 +164,9 @@ class DesktopConfiguration {
         const platform = resolveSupportedDesktopPlatform(configuredPlatform ?? process.platform);
         const launchOptions = parseDesktopLaunchOptions(process.argv, this.environment, application.isPackaged, lane, platform);
         const { httpProxy, isDevelopment } = launchOptions;
+        if (DESKTOP_LOCAL_RUNTIME.enabled && (isDevelopment || launchOptions.environmentOverride && launchOptions.environmentOverride !== base_RuntimeEnvironment.Production)) {
+            throw new Error('The local Desktop runtime requires the packaged prod environment.');
+        }
         let buildEnvironment = resolveBuildEnvironment(metadata);
         const isCanary = application.isPackaged && buildEnvironment === base_RuntimeEnvironment.Development;
         if (isDevelopment) {
@@ -175,8 +189,8 @@ class DesktopConfiguration {
         /**
      * 地区决定用户数据目录。两地包的 productName 同为 Today，
      * 不按地区分目录会共用同一份 Chromium profile 与单实例锁。
-     */ const appName = resolveApplicationName(launchOptions, buildEnvironment, platform, releaseRegion);
-        const userDataDirectoryName = resolveUserDataDirectoryName(launchOptions, buildEnvironment, platform, releaseRegion);
+     */ const appName = DESKTOP_LOCAL_RUNTIME.enabled ? 'Jarvis Agent' : resolveApplicationName(launchOptions, buildEnvironment, platform, releaseRegion);
+        const userDataDirectoryName = DESKTOP_LOCAL_RUNTIME.enabled ? localProfileName(application.getAppPath()) : resolveUserDataDirectoryName(launchOptions, buildEnvironment, platform, releaseRegion);
         const appDataPath = application.getPath('appData');
         const profileOptions = {
             appDataPath,
@@ -203,6 +217,7 @@ class DesktopConfiguration {
         }
         application.enableSandbox();
         this.value = {
+            localMode: DESKTOP_LOCAL_RUNTIME,
             appName,
             applicationBuild,
             buildEnvironment,

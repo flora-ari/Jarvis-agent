@@ -1,3 +1,4 @@
+import { LOCAL_AUTH_REQUEST_SCHEMA, matchesLocalAuthSchema } from '../../../local-auth-contract.mjs';
 import { schemaDefinitions } from './consts';
 import { base_InterfaceErrorCode } from '../../../contract/base';
 import { isObject as lodash_es_isObject, isFunction as lodash_es_isFunction, isBoolean as lodash_es_isBoolean, isNumber as lodash_es_isNumber, isString as lodash_es_isString, isEqual as lodash_es_isEqual } from 'lodash-es';
@@ -28,6 +29,7 @@ const resolveSchema = (schema)=>{
 };
 const matchesSchema = (inputSchema, value)=>{
     const schema = resolveSchema(inputSchema);
+    if (schema === LOCAL_AUTH_REQUEST_SCHEMA) return matchesLocalAuthSchema(schema, value);
     if (isPrimitiveBoolean(schema)) {
         return schema;
     }

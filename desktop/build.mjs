@@ -24,5 +24,7 @@ await build({ ...common, entryPoints: ['src/main/index.js'], outfile: 'dist/app/
 await build({ ...common, entryPoints: ['src/preload/desktop.ts'], outfile: 'dist/preload/desktop.cjs', format: 'cjs' })
 await build({ ...common, entryPoints: ['src/app/modules/web-runtime/runtime-host.ts'], outfile: 'dist/app/web-runtime-host.cjs', format: 'cjs' })
 
+// Only the local credential page is authored here; keep all recovered renderer assets.
+fs.cpSync('src/pages/local-login', 'dist/pages/local-login', { recursive: true })
 // renderer pages are prebuilt assets already present under dist/pages
 console.log('build complete')

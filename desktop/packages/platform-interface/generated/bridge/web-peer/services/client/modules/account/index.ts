@@ -28,6 +28,9 @@ class AccountModule {
         this.requestPhoneCode = (params)=>{
             return this.runtime.invoke('account', 'requestPhoneCode', params);
         };
+        this.verifyLocalCredentials = (params)=>{
+            return this.runtime.invoke('account', 'verifyLocalCredentials', params);
+        };
         this.verifyPhoneCode = (params)=>{
             return this.runtime.invoke('account', 'verifyPhoneCode', params);
         };

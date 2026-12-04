@@ -21,7 +21,7 @@ import { inject, injectable } from 'inversify';
 class ShellAccountRequestHeaders {
     /** Shared by the HTTP observer; observation never grants account authority. */ isTrustedApiRequest(browserSession, details) {
         const context = this.context.current;
-        return details.method !== 'OPTIONS' && hasExactHttpsOrigin(details.url, context.apiOrigin) && this.isTrustedRequest(browserSession, details, context.webOrigin, false);
+        return details.method !== 'OPTIONS' && hasExactHttpsOrigin(details.url, context.apiOrigin, context.localMode) && this.isTrustedRequest(browserSession, details, context.webOrigin, false);
     }
     clear(browserSession) {
         this.authenticatedRequests.delete(browserSession);
@@ -29,7 +29,7 @@ class ShellAccountRequestHeaders {
     }
     async prepare(browserSession, details, headers) {
         const context = this.context.current;
-        const targetsApi = hasExactHttpsOrigin(details.url, context.apiOrigin);
+        const targetsApi = hasExactHttpsOrigin(details.url, context.apiOrigin, context.localMode);
         const targetsWeb = utils_hasExactOrigin(details.url, context.webOrigin);
         const targetsLocalBff = targetsWeb && isLocalWebOrigin(context.webOrigin) && new URL(details.url).pathname.startsWith('/api/');
         const previouslyAuthenticated = this.authenticatedRequests.get(browserSession)?.has(details.id);
@@ -105,7 +105,7 @@ class ShellAccountRequestHeaders {
             return;
         }
         const current = this.context.current;
-        if (!hasExactHttpsOrigin(details.url, current.apiOrigin) || request.apiOrigin !== current.apiOrigin || request.webOrigin !== current.webOrigin || request.auth.environment !== current.environment || !this.isTrustedRequest(browserSession, request.details, current.webOrigin, false)) {
+        if (!hasExactHttpsOrigin(details.url, current.apiOrigin, current.localMode) || request.apiOrigin !== current.apiOrigin || request.webOrigin !== current.webOrigin || request.auth.environment !== current.environment || !this.isTrustedRequest(browserSession, request.details, current.webOrigin, false)) {
             return;
         }
         await this.adapter.sei.account.forceRefreshAuthContext(request.auth);

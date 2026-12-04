@@ -44,6 +44,8 @@ const createJsonSnapshot = (value)=>{
     }
 };
 const createBridgeTrafficRecord = (interfaceKind, direction, timestamp, payload, correlationId)=>{
+    // Local passwords must never enter debug snapshots or exported RPC traces.
+    if (isJsonObject(payload) && payload.channel === 'wei.account.verifyLocalCredentials') return undefined;
     // PCM carries user content. Neither debug inspection nor exported RPC traces may retain it.
     if (isJsonObject(payload) && (payload.method === 'cpi.audioPlayback.write' || payload.channel === 'wei.audioPlayback.write')) {
         return undefined;
