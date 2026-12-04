@@ -1,0 +1,703 @@
+{
+  "env": {
+    "_sentryRewriteFramesDistDir": ".next",
+    "_sentryRewriteFramesAssetPrefixPath": "",
+    "_sentryRelease": "63bdcb3901cf54f83828b8459e0d03cf70d3fed3",
+    "TODAY_WEB_TCK_UNZIP_MODE": "async",
+    "NEXT_PUBLIC_POSTHOG_HOST": "https://posthog.todayai.cn",
+    "NEXT_PUBLIC_POSTHOG_PROJECT_TOKEN_PROD": "phc_tgYcF4rN2hwtc3LHDBLhK8exETd9zYonqZuuWVaXrXnr",
+    "NEXT_PUBLIC_DESKTOP_STANDALONE_BUILD": "true",
+    "NEXT_PUBLIC_APP_ENV": "production",
+    "NEXT_PUBLIC_APP_VERSION": "0.0.2",
+    "NEXT_PUBLIC_BUILD_TIME": "2026-11-27T11:15:16.239Z",
+    "TCK_ASSET_PREFIX": "/__tck/v1/05ea46cedf1b0019"
+  },
+  "typescript": {
+    "ignoreBuildErrors": false,
+    "tsconfigPath": "./tsconfig.app.json"
+  },
+  "typedRoutes": false,
+  "distDir": ".next",
+  "cleanDistDir": true,
+  "assetPrefix": "",
+  "cacheMaxMemorySize": 52428800,
+  "configOrigin": "next.config.ts",
+  "useFileSystemPublicRoutes": true,
+  "generateEtags": true,
+  "pageExtensions": [
+    "desktop.tsx",
+    "tsx",
+    "ts",
+    "jsx",
+    "js"
+  ],
+  "instrumentationClientInject": [],
+  "poweredByHeader": true,
+  "compress": true,
+  "images": {
+    "deviceSizes": [
+      640,
+      750,
+      828,
+      1080,
+      1200,
+      1920,
+      2048,
+      3840
+    ],
+    "imageSizes": [
+      32,
+      48,
+      64,
+      96,
+      128,
+      256,
+      384
+    ],
+    "path": "/_next/image",
+    "loader": "default",
+    "loaderFile": "",
+    "domains": [],
+    "disableStaticImages": false,
+    "minimumCacheTTL": 14400,
+    "formats": [
+      "image/webp"
+    ],
+    "maximumRedirects": 3,
+    "maximumResponseBody": 50000000,
+    "dangerouslyAllowLocalIP": false,
+    "dangerouslyAllowSVG": false,
+    "contentSecurityPolicy": "script-src 'none'; frame-src 'none'; sandbox;",
+    "contentDispositionType": "attachment",
+    "localPatterns": [
+      {
+        "pathname": "**",
+        "search": ""
+      }
+    ],
+    "remotePatterns": [],
+    "qualities": [
+      75
+    ],
+    "unoptimized": true,
+    "customCacheHandler": false
+  },
+  "devIndicators": {
+    "position": "bottom-left"
+  },
+  "onDemandEntries": {
+    "maxInactiveAge": 60000,
+    "pagesBufferLength": 5
+  },
+  "basePath": "",
+  "sassOptions": {},
+  "trailingSlash": false,
+  "i18n": null,
+  "productionBrowserSourceMaps": false,
+  "excludeDefaultMomentLocales": true,
+  "reactProductionProfiling": false,
+  "reactStrictMode": null,
+  "reactMaxHeadersLength": 6000,
+  "httpAgentOptions": {
+    "keepAlive": true
+  },
+  "logging": {
+    "serverFunctions": true,
+    "browserToTerminal": "warn"
+  },
+  "compiler": {
+    "define": {
+      "REGION": "cn",
+      "FEATURE_ENABLE_BROWSER_USE": false,
+      "FEATURE_ENABLE_CHAT_AI_GENERATED_NOTICE": true,
+      "FEATURE_ENABLE_CHINESE_ONLY": true,
+      "FEATURE_ENABLE_CN_LEGAL_PAGES": true,
+      "FEATURE_ENABLE_DEMO_MODE": false,
+      "FEATURE_ENABLE_DISCORD_COMMUNITY_ENTRY": false,
+      "FEATURE_ENABLE_DOMESTIC_DOWNLOADS": true,
+      "FEATURE_ENABLE_EMAIL_LOGIN": false,
+      "FEATURE_ENABLE_FRIEND_INVITATIONS": true,
+      "FEATURE_ENABLE_GOOGLE": false,
+      "FEATURE_ENABLE_MICROSOFT": false,
+      "FEATURE_ENABLE_ONBOARDING_SAFETY_AFTER_CONNECTOR": true,
+      "FEATURE_ENABLE_PAYWALL": false,
+      "FEATURE_ENABLE_PHONE_LOGIN": true,
+      "FEATURE_ENABLE_RECORDING": true
+    },
+    "removeConsole": {
+      "exclude": [
+        "error",
+        "warn"
+      ]
+    }
+  },
+  "expireTime": 31536000,
+  "staticPageGenerationTimeout": 60,
+  "output": "standalone",
+  "modularizeImports": {
+    "@mui/icons-material": {
+      "transform": "@mui/icons-material/{{member}}"
+    },
+    "lodash": {
+      "transform": "lodash/{{member}}"
+    }
+  },
+  "outputFileTracingRoot": "D:\\a\\today-platform-web\\today-platform-web",
+  "allowedDevOrigins": [
+    "todayai.dev",
+    "today.ai",
+    "*.*",
+    "*.*.*",
+    "*.*.*.*",
+    "*.*.*.*.*",
+    "*.*.*.*.*.*"
+  ],
+  "enablePrerenderSourceMaps": true,
+  "cacheComponents": false,
+  "cacheLife": {
+    "default": {
+      "stale": 300,
+      "revalidate": 900,
+      "expire": 4294967294
+    },
+    "seconds": {
+      "stale": 30,
+      "revalidate": 1,
+      "expire": 60
+    },
+    "minutes": {
+      "stale": 300,
+      "revalidate": 60,
+      "expire": 3600
+    },
+    "hours": {
+      "stale": 300,
+      "revalidate": 3600,
+      "expire": 86400
+    },
+    "days": {
+      "stale": 300,
+      "revalidate": 86400,
+      "expire": 604800
+    },
+    "weeks": {
+      "stale": 300,
+      "revalidate": 604800,
+      "expire": 2592000
+    },
+    "max": {
+      "stale": 300,
+      "revalidate": 2592000,
+      "expire": 31536000
+    }
+  },
+  "cacheHandlers": {},
+  "deprecated": {},
+  "experimental": {
+    "agentUpgrade": "security",
+    "agentFeedback": false,
+    "coldCacheBadge": false,
+    "collapseAdapterRoutes": true,
+    "devValidationWorker": true,
+    "useSkewCookie": false,
+    "cssChunking": true,
+    "multiZoneDraftMode": false,
+    "appNavFailHandling": false,
+    "parallelRouteMetadata": false,
+    "prerenderEarlyExit": true,
+    "serverMinification": true,
+    "linkNoTouchStart": false,
+    "caseSensitiveRoutes": false,
+    "cachedNavigations": false,
+    "dynamicOnHover": false,
+    "reactBrowserBailout": true,
+    "useOffline": false,
+    "varyParams": true,
+    "optimisticRouting": true,
+    "concurrentRouterQueue": false,
+    "instrumentationClientRouterTransitionEvents": false,
+    "prefetchInlining": {
+      "maxSize": 2048,
+      "maxBundleSize": 10240
+    },
+    "preloadEntriesOnStart": true,
+    "clientRouterFilter": true,
+    "clientRouterFilterRedirects": false,
+    "fetchCacheKeyPrefix": "",
+    "proxyPrefetch": "flexible",
+    "optimisticClientCache": true,
+    "manualClientBasePath": false,
+    "cpus": 1,
+    "memoryBasedWorkersCount": false,
+    "imgOptConcurrency": null,
+    "imgOptOperationCache": null,
+    "imgOptTimeoutInSeconds": 7,
+    "imgOptMaxInputPixels": 268402689,
+    "imgOptSequentialRead": null,
+    "imgOptMozjpeg": true,
+    "isrFlushToDisk": true,
+    "workerThreads": false,
+    "optimizeCss": false,
+    "nextScriptWorkers": false,
+    "scrollRestoration": false,
+    "externalDir": false,
+    "devMemoryThresholdRestart": true,
+    "disableOptimizedLoading": false,
+    "gzipSize": true,
+    "craCompat": false,
+    "esmExternals": true,
+    "fullySpecified": false,
+    "swcTraceProfiling": false,
+    "forceSwcTransforms": false,
+    "requestInsights": false,
+    "largePageDataBytes": 128000,
+    "typedEnv": false,
+    "clientTraceMetadata": [
+      "baggage",
+      "sentry-trace"
+    ],
+    "parallelServerCompiles": false,
+    "parallelServerBuildTraces": false,
+    "ppr": false,
+    "authInterrupts": false,
+    "webpackMemoryOptimizations": false,
+    "optimizeServerReact": true,
+    "strictRouteTypes": false,
+    "useTypeScriptCli": true,
+    "removeUncaughtErrorAndRejectionListeners": false,
+    "validateRSCRequestHeaders": true,
+    "staleTimes": {
+      "dynamic": 60
+    },
+    "reactDebugChannel": true,
+    "serverComponentsHmrCache": true,
+    "serverComponentsHmrCancellation": false,
+    "staticGenerationMaxConcurrency": 8,
+    "staticGenerationMinPagesPerWorker": 25,
+    "transitionIndicator": false,
+    "gestureTransition": false,
+    "inlineCss": false,
+    "useCache": false,
+    "useCacheStaticRootParamTracking": false,
+    "globalNotFound": true,
+    "explicitParallelRouteChildren": true,
+    "strictRouteMatching": true,
+    "browserDebugInfoInTerminal": "warn",
+    "lockDistDir": true,
+    "disableResumeDataCacheCompression": false,
+    "proxyClientMaxBodySize": 10485760,
+    "hideLogsAfterAbort": false,
+    "mcpServer": true,
+    "exposeRuntimeErrorsToHMR": false,
+    "turbopackFileSystemCacheForDev": true,
+    "turbopackFileSystemCacheForBuild": true,
+    "turbopackStaleOutputMaxAge": 604800000,
+    "turbopackInferModuleSideEffects": true,
+    "turbopackPluginRuntimeStrategy": "childProcesses",
+    "turbopackSharedRuntime": true,
+    "turbopackMemoryEvictionMode": "auto",
+    "optimizePackageImports": [
+      "lucide-react",
+      "date-fns",
+      "lodash-es",
+      "ramda",
+      "antd",
+      "react-bootstrap",
+      "ahooks",
+      "@ant-design/icons",
+      "@headlessui/react",
+      "@headlessui-float/react",
+      "@heroicons/react/20/solid",
+      "@heroicons/react/24/solid",
+      "@heroicons/react/24/outline",
+      "@visx/visx",
+      "@tremor/react",
+      "rxjs",
+      "@mui/material",
+      "@mui/icons-material",
+      "recharts",
+      "react-use",
+      "effect",
+      "@effect/schema",
+      "@effect/platform",
+      "@effect/platform-node",
+      "@effect/platform-browser",
+      "@effect/platform-bun",
+      "@effect/sql",
+      "@effect/sql-mssql",
+      "@effect/sql-mysql2",
+      "@effect/sql-pg",
+      "@effect/sql-sqlite-node",
+      "@effect/sql-sqlite-bun",
+      "@effect/sql-sqlite-wasm",
+      "@effect/sql-sqlite-react-native",
+      "@effect/rpc",
+      "@effect/rpc-http",
+      "@effect/typeclass",
+      "@effect/experimental",
+      "@effect/opentelemetry",
+      "@material-ui/core",
+      "@material-ui/icons",
+      "@tabler/icons-react",
+      "mui-core",
+      "react-icons/ai",
+      "react-icons/bi",
+      "react-icons/bs",
+      "react-icons/cg",
+      "react-icons/ci",
+      "react-icons/di",
+      "react-icons/fa",
+      "react-icons/fa6",
+      "react-icons/fc",
+      "react-icons/fi",
+      "react-icons/gi",
+      "react-icons/go",
+      "react-icons/gr",
+      "react-icons/hi",
+      "react-icons/hi2",
+      "react-icons/im",
+      "react-icons/io",
+      "react-icons/io5",
+      "react-icons/lia",
+      "react-icons/lib",
+      "react-icons/lu",
+      "react-icons/md",
+      "react-icons/pi",
+      "react-icons/ri",
+      "react-icons/rx",
+      "react-icons/si",
+      "react-icons/sl",
+      "react-icons/tb",
+      "react-icons/tfi",
+      "react-icons/ti",
+      "react-icons/vsc",
+      "react-icons/wi"
+    ],
+    "useCacheTimeout": 54,
+    "instantInsights": {
+      "validationLevel": "warning"
+    },
+    "trustHostHeader": false,
+    "isExperimentalCompile": false
+  },
+  "htmlLimitedBots": "(?:[\\w-]+-Google|Google-[\\w-]+|Chrome-Lighthouse|Slurp|DuckDuckBot|baiduspider|yandex|sogou|bitlybot|tumblr|vkShare|quora link preview|redditbot|ia_archiver|Bingbot|BingPreview|applebot|facebookexternalhit|facebookcatalog|Twitterbot|LinkedInBot|Slackbot|Discordbot|WhatsApp|SkypeUriPreview|Yeti|googleweblight)|MicroMessenger|WeChat",
+  "bundlePagesRouterDependencies": false,
+  "configFileName": "next.config.ts",
+  "outputFileTracingIncludes": {
+    "/api/__tck/v1/**": [
+      "../../packages/today-widget-runtime/src/testing/tckb/*.tckb"
+    ],
+    "/api/widgets/v1/**": [
+      "../../packages/today-widget-runtime/src/testing/tckb/*.tckb"
+    ]
+  },
+  "crossOrigin": "anonymous",
+  "transpilePackages": [
+    "@todayai-labs/analytics",
+    "@todayai-labs/api-client",
+    "@todayai-labs/auth-client",
+    "@todayai-labs/i18n-patch",
+    "@todayai-labs/language",
+    "@todayai-labs/opal-icons",
+    "@todayai-labs/opal-tokens",
+    "@todayai-labs/opal-ui",
+    "@todayai-labs/platform-interface",
+    "@todayai-labs/realtime-contract",
+    "@todayai-labs/socket",
+    "@todayai-labs/today-client-cards",
+    "@todayai-labs/today-widget-runtime",
+    "@todayai-labs/utils",
+    "@todayai-labs/vars",
+    "@todayai-labs/web-extend-adapter",
+    "@todayai-labs/webview-bridge"
+  ],
+  "turbopack": {
+    "resolveAlias": {
+      "#web-extend-api": "../desktop-client/web-extended-prebuilt.ts",
+      "@/components/app-auth/invitation/login-ui": "./src/components/app-auth/invitation/login-ui.desktop.ts"
+    },
+    "rules": {
+      "**/packages/auth-client/src/*.{ts,tsx}": {
+        "loaders": [
+          "../../scripts/turbopack-strip-relative-js-ext.mjs"
+        ],
+        "condition": {
+          "not": "foreign"
+        }
+      },
+      "**/packages/platform-interface/**/*.{ts,tsx}": {
+        "loaders": [
+          "../../scripts/turbopack-strip-relative-js-ext.mjs"
+        ],
+        "condition": {
+          "not": "foreign"
+        }
+      },
+      "**/src/assets/*.{mp4,webm}": {
+        "type": "asset"
+      },
+      "**/instrumentation-client.*": {
+        "condition": {
+          "not": "foreign"
+        },
+        "loaders": [
+          {
+            "loader": "D:\\a\\today-platform-web\\today-platform-web\\node_modules\\.pnpm\\@sentry+nextjs@10.42.0_@ope_3cf97c286acd2d145c1ad2ac0118e73b\\node_modules\\@sentry\\nextjs\\build\\cjs\\config\\loaders\\valueInjectionLoader.js",
+            "options": {
+              "values": {
+                "_sentryRouteManifest": "{\"dynamicRoutes\":[{\"path\":\"/accept-invitation/:id\",\"regex\":\"^/accept-invitation/([^/]+)$\",\"paramNames\":[\"id\"],\"hasOptionalPrefix\":false},{\"path\":\"/feed/:batchId*?\",\"regex\":\"^/feed(?:/(.*))?$\",\"paramNames\":[\"batchId\"],\"hasOptionalPrefix\":false},{\"path\":\"/file-preview/:path*\",\"regex\":\"^/file-preview/(.+)$\",\"paramNames\":[\"path\"],\"hasOptionalPrefix\":false},{\"path\":\"/markdown/:path*\",\"regex\":\"^/markdown/(.+)$\",\"paramNames\":[\"path\"],\"hasOptionalPrefix\":false},{\"path\":\"/admin/:path*?\",\"regex\":\"^/admin(?:/(.*))?$\",\"paramNames\":[\"path\"],\"hasOptionalPrefix\":false},{\"path\":\"/diary/:date\",\"regex\":\"^/diary/([^/]+)$\",\"paramNames\":[\"date\"],\"hasOptionalPrefix\":false},{\"path\":\"/health/notes/:id\",\"regex\":\"^/health/notes/([^/]+)$\",\"paramNames\":[\"id\"],\"hasOptionalPrefix\":false},{\"path\":\"/memories/audio-notes/:recordingId\",\"regex\":\"^/memories/audio-notes/([^/]+)$\",\"paramNames\":[\"recordingId\"],\"hasOptionalPrefix\":false},{\"path\":\"/memories/phone-calls/:callId\",\"regex\":\"^/memories/phone-calls/([^/]+)$\",\"paramNames\":[\"callId\"],\"hasOptionalPrefix\":false},{\"path\":\"/memories/:id*\",\"regex\":\"^/memories/(.+)$\",\"paramNames\":[\"id\"],\"hasOptionalPrefix\":false},{\"path\":\"/ongoing/:id\",\"regex\":\"^/ongoing/([^/]+)$\",\"paramNames\":[\"id\"],\"hasOptionalPrefix\":false},{\"path\":\"/routines/:id\",\"regex\":\"^/routines/([^/]+)$\",\"paramNames\":[\"id\"],\"hasOptionalPrefix\":false},{\"path\":\"/tasks/routines/:id\",\"regex\":\"^/tasks/routines/([^/]+)$\",\"paramNames\":[\"id\"],\"hasOptionalPrefix\":false},{\"path\":\"/tasks/:id\",\"regex\":\"^/tasks/([^/]+)$\",\"paramNames\":[\"id\"],\"hasOptionalPrefix\":false},{\"path\":\"/share/m/:token\",\"regex\":\"^/share/m/([^/]+)$\",\"paramNames\":[\"token\"],\"hasOptionalPrefix\":false},{\"path\":\"/share/:encodedUrl\",\"regex\":\"^/share/([^/]+)$\",\"paramNames\":[\"encodedUrl\"],\"hasOptionalPrefix\":false}],\"staticRoutes\":[{\"path\":\"/callback\"},{\"path\":\"/forget-password\"},{\"path\":\"/login\"},{\"path\":\"/login/desktop-auth\"},{\"path\":\"/login/popup-callback\"},{\"path\":\"/reset-password\"},{\"path\":\"/two-factor\"},{\"path\":\"/two-factor/otp\"},{\"path\":\"/feeds\"},{\"path\":\"/artifact-preview\"},{\"path\":\"/browser-viewer\"},{\"path\":\"/settings-panel\"},{\"path\":\"/account\"},{\"path\":\"/legacy/connections\"},{\"path\":\"/legacy/devices\"},{\"path\":\"/legacy/devices/approve\"},{\"path\":\"/legacy/devices/denied\"},{\"path\":\"/legacy/devices/success\"},{\"path\":\"/dev-test\"},{\"path\":\"/app-permissions\"},{\"path\":\"/personal-info\"},{\"path\":\"/privacy\"},{\"path\":\"/support\"},{\"path\":\"/terms\"},{\"path\":\"/third-party-sharing\"},{\"path\":\"/\"},{\"path\":\"/browser\"},{\"path\":\"/calendar\"},{\"path\":\"/chat\"},{\"path\":\"/diaries\"},{\"path\":\"/health\"},{\"path\":\"/health/reports\"},{\"path\":\"/health/signals\"},{\"path\":\"/memories\"},{\"path\":\"/memories/audio-notes\"},{\"path\":\"/memories/phone-calls\"},{\"path\":\"/ongoing\"},{\"path\":\"/profile\"},{\"path\":\"/profile/about\"},{\"path\":\"/rapport\"},{\"path\":\"/routines\"},{\"path\":\"/tasks\"},{\"path\":\"/tasks/new\"},{\"path\":\"/today\"},{\"path\":\"/today/v1\"},{\"path\":\"/today-v3\"},{\"path\":\"/oauth/consent\"},{\"path\":\"/oauth/popup/callback\"},{\"path\":\"/oauth/popup/preparing\"},{\"path\":\"/oauth/select-account\"},{\"path\":\"/oauth/select-organization\"},{\"path\":\"/pay-package\"},{\"path\":\"/connect/telegram\"},{\"path\":\"/share\"},{\"path\":\"/connectors/dingtalk/cli-access-request\"},{\"path\":\"/notifications-demo\"},{\"path\":\"/today-demo\"},{\"path\":\"/today-demo/scene\"}],\"isrRoutes\":[]}",
+                "_sentryNextJsVersion": "16.4.5"
+              }
+            }
+          }
+        ]
+      },
+      "**/instrumentation.*": {
+        "condition": {
+          "not": "foreign"
+        },
+        "loaders": [
+          {
+            "loader": "D:\\a\\today-platform-web\\today-platform-web\\node_modules\\.pnpm\\@sentry+nextjs@10.42.0_@ope_3cf97c286acd2d145c1ad2ac0118e73b\\node_modules\\@sentry\\nextjs\\build\\cjs\\config\\loaders\\valueInjectionLoader.js",
+            "options": {
+              "values": {
+                "__SENTRY_SERVER_MODULES__": {
+                  "@auth0/auth0-react": "catalog:",
+                  "@base-ui/react": "catalog:",
+                  "@better-auth/oauth-provider": "catalog:",
+                  "@emoji-mart/data": "catalog:",
+                  "@emoji-mart/react": "catalog:",
+                  "@file-viewer/doc": "catalog:",
+                  "@hookform/resolvers": "catalog:",
+                  "@inversifyjs/binding-decorators": "catalog:",
+                  "@mathjax/mathjax-tex-font": "catalog:",
+                  "@mathjax/src": "catalog:",
+                  "@phosphor-icons/react": "catalog:",
+                  "@radix-ui/react-avatar": "catalog:",
+                  "@radix-ui/react-checkbox": "catalog:",
+                  "@radix-ui/react-dialog": "catalog:",
+                  "@radix-ui/react-dropdown-menu": "catalog:",
+                  "@radix-ui/react-icons": "catalog:",
+                  "@radix-ui/react-label": "catalog:",
+                  "@radix-ui/react-popover": "catalog:",
+                  "@radix-ui/react-radio-group": "catalog:",
+                  "@radix-ui/react-scroll-area": "catalog:",
+                  "@radix-ui/react-select": "catalog:",
+                  "@radix-ui/react-separator": "catalog:",
+                  "@radix-ui/react-slot": "catalog:",
+                  "@radix-ui/react-switch": "catalog:",
+                  "@radix-ui/react-tooltip": "catalog:",
+                  "@react-three/fiber": "catalog:",
+                  "@revenuecat/purchases-js": "catalog:",
+                  "@sentry-internal/browser-utils": "catalog:",
+                  "@sentry/browser": "catalog:",
+                  "@sentry/nextjs": "catalog:",
+                  "@shadergradient/react": "catalog:",
+                  "@tanstack/react-query": "catalog:",
+                  "@tanstack/react-query-devtools": "catalog:",
+                  "@tanstack/react-query-persist-client": "catalog:",
+                  "@today-web/today-web-jsapi": "workspace:*",
+                  "@todayai-labs/analytics": "workspace:*",
+                  "@todayai-labs/api-client": "workspace:*",
+                  "@todayai-labs/auth-client": "workspace:*",
+                  "@todayai-labs/consts": "workspace:*",
+                  "@todayai-labs/demo-mode": "workspace:*",
+                  "@todayai-labs/i18n": "catalog:",
+                  "@todayai-labs/i18n-patch": "workspace:*",
+                  "@todayai-labs/language": "workspace:*",
+                  "@todayai-labs/opal-icons": "workspace:*",
+                  "@todayai-labs/opal-shell-geometry": "workspace:*",
+                  "@todayai-labs/opal-tokens": "workspace:*",
+                  "@todayai-labs/opal-ui": "workspace:*",
+                  "@todayai-labs/platform-interface": "workspace:*",
+                  "@todayai-labs/realtime-contract": "workspace:*",
+                  "@todayai-labs/socket": "workspace:*",
+                  "@todayai-labs/tck": "catalog:",
+                  "@todayai-labs/tck-bundle-format": "catalog:",
+                  "@todayai-labs/tck-host": "catalog:",
+                  "@todayai-labs/today-client-cards": "workspace:*",
+                  "@todayai-labs/today-widget-runtime": "workspace:*",
+                  "@todayai-labs/utils": "workspace:*",
+                  "@todayai-labs/web-extend-adapter": "workspace:*",
+                  "@todayai-labs/webview-bridge": "workspace:*",
+                  "@web-ppt/core": "catalog:",
+                  "@zag-js/presence": "catalog:",
+                  "ahooks": "catalog:",
+                  "better-auth": "catalog:",
+                  "camera-controls": "catalog:",
+                  "class-variance-authority": "catalog:",
+                  "clsx": "catalog:",
+                  "cmdk": "catalog:",
+                  "date-fns": "catalog:",
+                  "debug": "catalog:",
+                  "dexie": "catalog:",
+                  "docx-preview": "catalog:",
+                  "dompurify": "catalog:",
+                  "emoji-mart": "catalog:",
+                  "fast-diff": "catalog:",
+                  "fflate": "catalog:",
+                  "gsap": "catalog:",
+                  "heic-to": "catalog:",
+                  "html-to-image": "catalog:",
+                  "hyphenated-en-us": "catalog:",
+                  "i18next": "catalog:",
+                  "idb-keyval": "catalog:",
+                  "inversify": "catalog:",
+                  "jose": "catalog:",
+                  "latex.js": "catalog:",
+                  "layout-zoom": "catalog:",
+                  "lenis": "catalog:",
+                  "livekit-client": "catalog:",
+                  "lodash-es": "catalog:",
+                  "luxon": "^3.7.2",
+                  "mdast-util-from-markdown": "catalog:",
+                  "mdast-util-gfm-strikethrough": "catalog:",
+                  "mediabunny": "catalog:",
+                  "micromark-extension-gfm-strikethrough": "catalog:",
+                  "motion": "catalog:",
+                  "nanoid": "catalog:",
+                  "next": "catalog:",
+                  "next-i18next": "catalog:",
+                  "next-themes": "catalog:",
+                  "ogl": "catalog:",
+                  "oidc-client-ts": "catalog:",
+                  "p-queue": "catalog:",
+                  "pdfjs-dist": "catalog:",
+                  "posthog-js": "catalog:",
+                  "qrcode.react": "catalog:",
+                  "react": "catalog:",
+                  "react-dom": "catalog:",
+                  "react-easy-crop": "catalog:",
+                  "react-hook-form": "catalog:",
+                  "react-hyphen": "catalog:",
+                  "react-i18next": "catalog:",
+                  "react-oidc-context": "catalog:",
+                  "react-virtuoso": "catalog:",
+                  "reflect-metadata": "catalog:",
+                  "rxjs": "^7.8.2",
+                  "scheduler": "^0.27.0",
+                  "tailwind-merge": "catalog:",
+                  "three": "catalog:",
+                  "three-stdlib": "catalog:",
+                  "tldts": "^7.0.26",
+                  "tw-animate-css": "catalog:",
+                  "ua-parser-js": "catalog:",
+                  "xlsx": "catalog:",
+                  "zod": "catalog:",
+                  "zustand": "catalog:",
+                  "@faker-js/faker": "catalog:",
+                  "@fontsource/geist": "catalog:",
+                  "@fontsource/geist-mono": "catalog:",
+                  "@fontsource/nothing-you-could-do": "catalog:",
+                  "@fontsource/square-peg": "catalog:",
+                  "@next/env": "catalog:",
+                  "@opennextjs/cloudflare": "catalog:",
+                  "@playwright/test": "catalog:",
+                  "@storybook/react-vite": "catalog:",
+                  "@tailwindcss/postcss": "catalog:",
+                  "@tailwindcss/vite": "catalog:",
+                  "@todayai-labs/storybook": "workspace:*",
+                  "@todayai-labs/tck-shared-deps": "catalog:",
+                  "@todayai-labs/tsconfig": "workspace:*",
+                  "@todayai-labs/vars": "workspace:*",
+                  "@types/debug": "catalog:",
+                  "@types/lodash-es": "catalog:",
+                  "@types/luxon": "^3.7.1",
+                  "@types/mdast": "catalog:",
+                  "@types/node": "catalog:",
+                  "@types/react": "catalog:",
+                  "@types/react-dom": "catalog:",
+                  "@types/three": "catalog:",
+                  "@vitejs/plugin-react": "catalog:",
+                  "@vitejs/plugin-react-swc": "^4.2.3",
+                  "agentation": "catalog:",
+                  "dedent": "catalog:",
+                  "esbuild": "^0.28.0",
+                  "fake-indexeddb": "catalog:",
+                  "msw": "catalog:",
+                  "react-scan": "catalog:",
+                  "storybook": "catalog:",
+                  "tailwindcss": "catalog:",
+                  "tsx": "catalog:",
+                  "typescript": "catalog:",
+                  "vite": "catalog:",
+                  "vite-tsconfig-paths": "catalog:",
+                  "wrangler": "catalog:",
+                  "zx": "catalog:"
+                },
+                "_sentryNextJsVersion": "16.4.5"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "root": "D:\\a\\today-platform-web\\today-platform-web"
+  },
+  "serverExternalPackages": [
+    "amqplib",
+    "connect",
+    "dataloader",
+    "express",
+    "generic-pool",
+    "graphql",
+    "@hapi/hapi",
+    "ioredis",
+    "kafkajs",
+    "koa",
+    "lru-memoizer",
+    "mongodb",
+    "mongoose",
+    "mysql",
+    "mysql2",
+    "knex",
+    "pg",
+    "pg-pool",
+    "@node-redis/client",
+    "@redis/client",
+    "redis",
+    "tedious"
+  ],
+  "repoRoot": "D:\\a\\today-platform-web\\today-platform-web",
+  "distDirRoot": ".next",
+  "_originalRewrites": {
+    "beforeFiles": [],
+    "afterFiles": [
+      {
+        "source": "/downloads/llms.txt",
+        "destination": "/downloads/llms/cn.txt"
+      },
+      {
+        "source": "/api/cloud/:path*",
+        "destination": "https://api.todayai.cn/:path*"
+      },
+      {
+        "source": "/api/cloud-cn/:path*",
+        "destination": "https://api.todayai.cn/:path*"
+      }
+    ],
+    "fallback": []
+  },
+  "_originalRedirects": [
+    {
+      "source": "/downloads",
+      "destination": "/today",
+      "permanent": false
+    },
+    {
+      "source": "/landing",
+      "destination": "/today",
+      "permanent": false
+    },
+    {
+      "source": "/thanks",
+      "destination": "/today",
+      "permanent": false
+    },
+    {
+      "source": "/waitlist",
+      "destination": "/today",
+      "permanent": false
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+
+const consts_DESKTOP_WEB_RUNTIME_PIPE_PREFIX = '\\\\.\\pipe\\today-web-runtime-';
+// Keep below macOS's 104-byte sockaddr_un limit even when TMPDIR is long.
+const DESKTOP_WEB_RUNTIME_SOCKET_ROOT = '/tmp';
+const consts_DESKTOP_WEB_RUNTIME_SOCKET_DIRECTORY_PREFIX = 'today-wr-';
+const consts_DESKTOP_WEB_RUNTIME_SOCKET_NAME = 'runtime.sock';
+const consts_DESKTOP_WEB_RUNTIME_SOCKET_MAX_BYTES = 103;
+
+;
+
+export { consts_DESKTOP_WEB_RUNTIME_PIPE_PREFIX, DESKTOP_WEB_RUNTIME_SOCKET_ROOT, consts_DESKTOP_WEB_RUNTIME_SOCKET_DIRECTORY_PREFIX, consts_DESKTOP_WEB_RUNTIME_SOCKET_NAME, consts_DESKTOP_WEB_RUNTIME_SOCKET_MAX_BYTES };

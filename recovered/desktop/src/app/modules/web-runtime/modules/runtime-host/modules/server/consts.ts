@@ -1,0 +1,23 @@
+import { DESKTOP_WEB_RUNTIME_AUTH_HEADER } from '../../../../consts';
+import { DESKTOP_WEB_RUNTIME_LOGICAL_ORIGIN_HEADER } from '../../../../consts';
+import { DESKTOP_WEB_RUNTIME_PROBE_HEADER } from '../../../../consts';
+import { DESKTOP_WEB_RUNTIME_TRAFFIC_LANE_HEADER } from '../../../../consts';
+
+
+
+const PRIVATE_RUNTIME_REQUEST_HEADERS = Object.freeze([
+    DESKTOP_WEB_RUNTIME_AUTH_HEADER,
+    DESKTOP_WEB_RUNTIME_LOGICAL_ORIGIN_HEADER,
+    DESKTOP_WEB_RUNTIME_PROBE_HEADER,
+    DESKTOP_WEB_RUNTIME_TRAFFIC_LANE_HEADER
+]);
+const ORIGIN_REQUEST_HEADERS = Object.freeze([
+    'origin'
+]);
+const TRAFFIC_LANE_REQUEST_HEADERS = Object.freeze([
+    'x-traffic-lane'
+]);
+
+;
+
+export { PRIVATE_RUNTIME_REQUEST_HEADERS, ORIGIN_REQUEST_HEADERS, TRAFFIC_LANE_REQUEST_HEADERS };

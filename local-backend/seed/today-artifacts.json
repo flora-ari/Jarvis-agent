@@ -1,0 +1,36 @@
+{
+ "pages": [
+  {
+   "v": 1,
+   "storedAt": 1796201475048,
+   "payload": {
+    "html": "",
+    "updatedAt": "2026-12-02T08:51:15.042Z",
+    "hasTodayPageV2": false,
+    "refresh": {
+     "nextRunAt": "2026-12-02T08:51:15.042Z",
+     "timezone": "Asia/Shanghai",
+     "routine": "morning-brief"
+    },
+    "welcome": {
+     "page": "",
+     "chat": {
+      "deepLink": "",
+      "label": ""
+     }
+    },
+    "welcomeSurface": {
+     "hello": "Hello sheep",
+     "connectors": [],
+     "welcome": {
+      "page": "",
+      "chat": {
+       "deepLink": "",
+       "label": ""
+      }
+     }
+    }
+   }
+  }
+ ]
+}

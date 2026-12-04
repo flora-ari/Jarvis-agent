@@ -1,0 +1,6 @@
+
+const NODE_INSPECTOR_HOST = '127.0.0.1';
+
+;
+
+export { NODE_INSPECTOR_HOST };

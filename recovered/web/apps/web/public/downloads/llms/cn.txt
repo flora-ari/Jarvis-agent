@@ -1,0 +1,26 @@
+# Today AI
+
+> Official Today AI downloads and browser extension installation links.
+
+These links are for the China edition of Today AI. Choose the edition that matches the user's account.
+All links below can be read without JavaScript, browser detection, or signing in. The downloads page may show different options depending on the browser and device.
+
+## Downloads
+
+- [Downloads page](https://todayai.cn/downloads): All supported platforms and installation options.
+- [macOS Apple Silicon (arm64)](https://releases.todayai.cn/apps/today/macos-cn/latest/today-macos-arm64.dmg): Latest stable desktop installer.
+- [macOS Intel (x86_64)](https://releases.todayai.cn/apps/today/macos-cn/latest/today-macos-x86_64.dmg): Latest stable desktop installer.
+- [Windows x64](https://releases.todayai.cn/apps/today/desktop/windows-cn/latest/today-windows-x64.exe): Latest stable desktop installer.
+- [Windows ARM64](https://releases.todayai.cn/apps/today/desktop/windows-cn/latest/today-windows-arm64.exe): Latest stable desktop installer.
+- [Linux x64 (AppImage)](https://releases.todayai.cn/apps/today/desktop/linux-cn/latest/today-linux-x64.AppImage): Latest stable desktop installer.
+- [Linux ARM64 (AppImage)](https://releases.todayai.cn/apps/today/desktop/linux-cn/latest/today-linux-arm64.AppImage): Latest stable desktop installer.
+- [iOS](https://apps.apple.com/cn/app/id6775764827): Install Today AI from the China App Store.
+- [Android APK information](https://todayai.cn/api/public/android-apk-download): JSON with an apkUrl field containing the current APK download URL, or null when unavailable. See the downloads page for availability.
+
+## Browser extension
+
+The Today AI browser extension connects a desktop browser to Today AI. Desktop Google Chrome and Microsoft Edge use the same extension. Mobile browsers are not supported.
+
+- [Chrome Web Store](https://chromewebstore.google.com/detail/edkhmdfegifiidpkfifcoiafjgbopggj): Install the Today AI browser extension in desktop Chrome or Edge.
+- [Browser extension ZIP](https://releases.todayai.cn/apps/today/browser-extension-cn/latest/today-extension-chrome.zip): Download the extension for manual installation. Unzip it, open chrome://extensions or edge://extensions, enable Developer mode, choose Load unpacked, and select the extracted extension folder.
+- [Browser extension installation guide](https://todayai.cn/thanks?platform=browserExtension): Manual installation instructions.

@@ -1,0 +1,1017 @@
+{
+ "canonicalMessages": [
+  {
+   "id": "msg_fd8df947-5418-404a-b47c-420571844cc2",
+   "conversationId": "local-conversation",
+   "threadId": "local-thread",
+   "cursor": "2",
+   "role": "assistant",
+   "state": "completed",
+   "isFinal": true,
+   "originClientMessageId": "00001M8TYZXNC9CY0QTXZVSCHNG8G",
+   "createdAt": "2026-12-02T08:47:31.147Z",
+   "updatedAt": "2026-12-02T08:47:31.147Z",
+   "body": {
+    "parts": [
+     {
+      "messageType": "text",
+      "content": {
+       "text": "你好！很高兴见到你。😊\n\n我是DeepSeek，由深度求索公司创造的AI助手。我可以帮你解答问题、进行文本处理、提供建议等等。\n\n既然你提到了“结构化测试”，我可以帮你：\n- 设计测试用例或测试方案\n- 分析测试结果\n- 讨论测试方法论\n- 或者其他任何你需要的帮助\n\n有什么具体想聊的或需要我帮忙的吗？"
+      }
+     }
+    ]
+   },
+   "scopeKey": "http://127.0.0.1:8787|uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "segmentId": "965c5524-ca16-4beb-92bc-de6305b07224",
+   "segmentOrder": 0,
+   "appliedEpoch": 1,
+   "cacheAdmission": {
+    "generation": "6402b709-25d9-441d-ad1f-f970afb92cf3",
+    "sequence": 1
+   }
+  },
+  {
+   "id": "msg_54fb8cae-06a8-458b-b937-8bfe1aafd655",
+   "conversationId": "uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "threadId": "local-thread",
+   "cursor": "1",
+   "role": "user",
+   "state": "completed",
+   "isFinal": true,
+   "clientMessageId": "00001M8TZ71PNEFKCGXD5K2M67D0E",
+   "createdAt": "2026-12-02T08:51:22.273Z",
+   "updatedAt": "2026-12-02T08:51:22.273Z",
+   "body": {
+    "parts": [
+     {
+      "messageType": "text",
+      "content": {
+       "text": "会话对齐测试：你好"
+      }
+     }
+    ]
+   },
+   "scopeKey": "http://127.0.0.1:8787|uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "segmentId": "220c2b16-ebbf-40df-b1be-5933d8df0ff7",
+   "segmentOrder": 0,
+   "appliedEpoch": 3,
+   "localCreatedAt": "2026-12-02T08:51:22.029Z",
+   "cacheAdmission": {
+    "generation": "9888f28a-4898-48b7-8715-1c9e9938cdad",
+    "sequence": 1
+   }
+  },
+  {
+   "id": "msg_e0fc9412-5931-4145-9001-365c247ed296",
+   "conversationId": "uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "threadId": "local-thread",
+   "cursor": "2",
+   "role": "assistant",
+   "state": "completed",
+   "isFinal": true,
+   "originClientMessageId": "00001M8TZ71PNEFKCGXD5K2M67D0E",
+   "createdAt": "2026-12-02T08:51:24.461Z",
+   "updatedAt": "2026-12-02T08:51:24.461Z",
+   "body": {
+    "parts": [
+     {
+      "messageType": "text",
+      "content": {
+       "text": "你好！很高兴见到你。我是DeepSeek，由深度求索公司创造的AI助手。有什么我可以帮你的吗？无论是回答问题、提供建议，还是陪你聊聊天，我都很乐意帮忙！😊"
+      }
+     }
+    ]
+   },
+   "scopeKey": "http://127.0.0.1:8787|uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "segmentId": "220c2b16-ebbf-40df-b1be-5933d8df0ff7",
+   "segmentOrder": 1,
+   "appliedEpoch": 4,
+   "cacheAdmission": {
+    "generation": "9888f28a-4898-48b7-8715-1c9e9938cdad",
+    "sequence": 2
+   }
+  },
+  {
+   "id": "msg_aw_3691c1732b057923088347ff372afaa8c9359d6df8cd5a120de20e92e69312d4",
+   "conversationId": "01a2346c-5a64-7df6-a9bc-dc55ed24305b",
+   "threadId": "01a2346c-5a64-763b-addf-27e01051aa8e",
+   "cursor": "eyJ2IjoxLCJ0IjoxNzk2MTc2MTA3MzQ0LCJpZCI6Im1zZ19hd18zNjkxYzE3MzJiMDU3OTIzMDg4MzQ3ZmYzNzJhZmFhOGM5MzU5ZDZkZjhjZDVhMTIwZGUyMGU5MmU2OTMxMmQ0In0",
+   "role": "assistant",
+   "state": "completed",
+   "isFinal": true,
+   "originMessageId": "01a2346c-5a64-746a-ba31-f4cf03959aab",
+   "originClientMessageId": "tc:task:01a2346c-5a64-7efc-a13f-6eb222ee3c80",
+   "originTriggerType": "automation",
+   "reactions": {
+    "complete": true,
+    "items": []
+   },
+   "createdAt": "2026-12-02T01:48:27.344754Z",
+   "updatedAt": "2026-12-02T01:48:27.344754Z",
+   "body": {
+    "parts": [
+     {
+      "messageType": "text",
+      "content": {
+       "text": "Brief: 截至 2026-12-02 09:44（Asia/Shanghai），Gmail、日历、飞书、GitHub 等外部数据源本轮全部不可读或为空，健康数据也没有任何条目，因此这份第一页只能建立在设备与已有记忆确认过的事实上：陈杰（sheep，也是「小呆羊」）22 岁，广东松山职业技术学院软件技术 2023 级，同时在广东诚飞智能科技承担实训设备的售前与交付材料。"
+      }
+     },
+     {
+      "messageType": "linkPreview",
+      "content": {
+       "id": "https://todayai.cn/feed/20261202-welcome",
+       "url": "https://todayai.cn/feed/20261202-welcome",
+       "canonicalUrl": "https://todayai.cn/feed/20261202-welcome",
+       "title": "today-page",
+       "kind": "generic",
+       "fetchedAt": "2026-12-02T01:48:27.344754Z",
+       "status": "ready"
+      }
+     }
+    ]
+   },
+   "scopeKey": "https://api.todayai.cn|uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "segmentId": "b2c61c49-4bf7-41c6-b31c-4cf3917fc644",
+   "segmentOrder": 0,
+   "appliedEpoch": 1,
+   "cacheAdmission": {
+    "generation": "79c433f0-6402-4eff-9a2b-1973071e1253",
+    "sequence": 1
+   }
+  },
+  {
+   "id": "msg_aw_8f4357330581748a1f6377fd039d82908308960ea0d897e5b3bd9b6355c631f2",
+   "conversationId": "01a2353e-dde7-71a7-bf23-255d8535ef9d",
+   "threadId": "01a2353e-dde7-7405-8fee-9b2a55f2149a",
+   "cursor": "eyJ2IjoxLCJ0IjoxNzk2MTg5NjQzMjUyLCJpZCI6Im1zZ19hd184ZjQzNTczMzA1ODE3NDhhMWY2Mzc3ZmQwMzlkODI5MDgzMDg5NjBlYTBkODk3ZTViM2JkOWI2MzU1YzYzMWYyIn0",
+   "role": "assistant",
+   "state": "completed",
+   "isFinal": true,
+   "originMessageId": "01a2353e-dde7-7c23-858b-e5ad153ed28d",
+   "originClientMessageId": "tc:task:01a2353e-dde7-7102-b21a-37f919e1add5",
+   "originTriggerType": "automation",
+   "reactions": {
+    "complete": true,
+    "items": []
+   },
+   "createdAt": "2026-12-02T05:34:03.252011Z",
+   "updatedAt": "2026-12-02T05:34:03.252011Z",
+   "body": {
+    "parts": [
+     {
+      "messageType": "text",
+      "content": {
+       "text": "日报周报，帮你整理好"
+      }
+     }
+    ]
+   },
+   "scopeKey": "https://api.todayai.cn|uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "segmentId": "0ff9bb0b-8d6c-443c-9422-5f962d30f4f3",
+   "segmentOrder": 0,
+   "appliedEpoch": 1,
+   "cacheAdmission": {
+    "generation": "6efd0686-5473-42e4-bc15-22e3b5705979",
+    "sequence": 1
+   }
+  },
+  {
+   "id": "01a23475-1e8b-7607-a3a0-20f6e1ba30b3",
+   "conversationId": "uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "threadId": "01a23475-1e8b-7cc9-94c2-53fd832d5d32",
+   "cursor": "eyJ2IjoxLCJ0IjoxNzk2MTc2NDIwNTA1LCJpZCI6IjAxYTIzNDc1LTFlOGItNzYwNy1hM2EwLTIwZjZlMWJhMzBiMyJ9",
+   "role": "user",
+   "state": "completed",
+   "isFinal": true,
+   "originMessageId": "wechat:o9cq80zARSb_Qw7g-4m7MaYMEuMY@im.wechat:7533709943957724000",
+   "originTriggerType": "asst_response",
+   "reactions": {
+    "complete": true,
+    "items": []
+   },
+   "createdAt": "2026-12-02T01:53:40.505728Z",
+   "updatedAt": "2026-12-02T01:53:40.505728Z",
+   "body": {
+    "parts": [
+     {
+      "messageType": "text",
+      "content": {
+       "text": "怎么说？今天干嘛好？"
+      }
+     }
+    ]
+   },
+   "scopeKey": "https://api.todayai.cn|uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "segmentId": "4f1980bd-f4d9-463c-bee4-034359bacf06",
+   "segmentOrder": 4,
+   "appliedEpoch": 29,
+   "cacheAdmission": {
+    "generation": "5963fced-8122-4b33-857a-63dc991a8980",
+    "sequence": 5
+   }
+  },
+  {
+   "id": "msg_aw_4c3373bddf49a711c4c0fec9ed245dc63d9ffb61f96b352bcaa23376b6856489",
+   "conversationId": "uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "threadId": "01a23470-57d7-7b15-aa2c-541b72f6a527",
+   "cursor": "eyJ2IjoxLCJ0IjoxNzk2MTc2MTExMDkzLCJpZCI6Im1zZ19hd180YzMzNzNiZGRmNDlhNzExYzRjMGZlYzllZDI0NWRjNjNkOWZmYjYxZjk2YjM1MmJjYWEyMzM3NmI2ODU2NDg5In0",
+   "role": "assistant",
+   "state": "completed",
+   "isFinal": true,
+   "originMessageId": "01a23470-57d7-7985-8718-77c9c9f76b91",
+   "originClientMessageId": "tc:task:01a2346c-5a64-7efc-a13f-6eb222ee3c80",
+   "originTriggerType": "automation",
+   "reactions": {
+    "complete": true,
+    "items": []
+   },
+   "createdAt": "2026-12-02T01:48:31.093448Z",
+   "updatedAt": "2026-12-02T01:48:31.093448Z",
+   "body": {
+    "parts": [
+     {
+      "messageType": "text",
+      "content": {
+       "text": "早上好 sheep，你的第一份简报出来了。今天 Gmail、日历、飞书、GitHub 这些外部数据源都读不到内容，健康数据也是空的，所以这份只能从设备和记忆里确认的信息出发：你是陈杰，22 岁，广东松山职业技术学院软件技术 2023 级，同时在广东诚飞智能科技做实训设备的售前与交付材料。"
+      }
+     },
+     {
+      "messageType": "brief_card",
+      "content": {
+       "text": "首份简报 · 12月2日",
+       "url": "https://todayai.cn/feed/20261202-welcome",
+       "targetType": "link",
+       "icon": "brief_first",
+       "metadata": {
+        "todayBrief": {
+         "kind": "first_today_page",
+         "localDate": "2026-12-02",
+         "version": "v2",
+         "batchId": "20261202-welcome",
+         "widgetKind": "welcome",
+         "widgetCount": 8,
+         "pushedAt": "2026-12-02T01:48:25.505Z",
+         "taskId": "01a2346c-5a64-7efc-a13f-6eb222ee3c80"
+        }
+       }
+      }
+     }
+    ]
+   },
+   "scopeKey": "https://api.todayai.cn|uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "segmentId": "4f1980bd-f4d9-463c-bee4-034359bacf06",
+   "segmentOrder": 3,
+   "appliedEpoch": 29,
+   "cacheAdmission": {
+    "generation": "5963fced-8122-4b33-857a-63dc991a8980",
+    "sequence": 4
+   }
+  },
+  {
+   "id": "msg_aw_619ae5d7934dbb4eba3f8391bf01b79ebafeead2b31d21d0d0c1faab8de2bd8c",
+   "conversationId": "uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "threadId": "01a23467-2834-763f-b80a-41154caf6f65",
+   "cursor": "eyJ2IjoxLCJ0IjoxNzk2MTc1NTA4NTIyLCJpZCI6Im1zZ19hd182MTlhZTVkNzkzNGRiYjRlYmEzZjgzOTFiZjAxYjc5ZWJhZmVlYWQyYjMxZDIxZDBkMGMxZmFhYjhkZTJiZDhjIn0",
+   "role": "assistant",
+   "state": "completed",
+   "isFinal": true,
+   "originMessageId": "01a23467-2834-790e-b779-b757ca93272e",
+   "originClientMessageId": "onboarding-welcome:uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "originTriggerType": "asst_response",
+   "reactions": {
+    "complete": true,
+    "items": []
+   },
+   "createdAt": "2026-12-02T01:38:28.522412Z",
+   "updatedAt": "2026-12-02T01:38:28.522412Z",
+   "body": {
+    "parts": [
+     {
+      "messageType": "text",
+      "content": {
+       "text": "以后有事都可以直接跟我说，找资料、理清思路、跑腿办事，都行。我记性还可以，慢慢就熟了。"
+      }
+     }
+    ]
+   },
+   "scopeKey": "https://api.todayai.cn|uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "segmentId": "4f1980bd-f4d9-463c-bee4-034359bacf06",
+   "segmentOrder": 1,
+   "appliedEpoch": 29,
+   "cacheAdmission": {
+    "generation": "5963fced-8122-4b33-857a-63dc991a8980",
+    "sequence": 2
+   }
+  },
+  {
+   "id": "msg_aw_6f9f530bf87554271e1283a492da8113d4d4e642146a9f45e73c04a9280766fb",
+   "conversationId": "uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "threadId": "01a2353e-e5dc-7470-a2c4-71f7b569776c",
+   "cursor": "eyJ2IjoxLCJ0IjoxNzk2MTg5NjQ3Mzk5LCJpZCI6Im1zZ19hd182ZjlmNTMwYmY4NzU1NDI3MWUxMjgzYTQ5MmRhODExM2Q0ZDRlNjQyMTQ2YTlmNDVlNzNjMDRhOTI4MDc2NmZiIn0",
+   "role": "assistant",
+   "state": "completed",
+   "isFinal": true,
+   "originMessageId": "01a2353e-e5dc-7371-a616-5c859959f467",
+   "originClientMessageId": "tc:task:01a2353e-dde7-7102-b21a-37f919e1add5",
+   "originTriggerType": "asst_proactive",
+   "originTriggerSource": "inspiration.daily",
+   "reactions": {
+    "complete": true,
+    "items": []
+   },
+   "createdAt": "2026-12-02T05:34:07.399695Z",
+   "updatedAt": "2026-12-02T05:34:07.399695Z",
+   "body": {
+    "parts": [
+     {
+      "messageType": "idea_recommendation_card",
+      "content": {
+       "cardId": "ic_e1aaee5e84f51177e0eccb0048557261",
+       "source": "daily",
+       "text": "公司有固定的日报周报填报，我可以把这周的事按规范先整理成一版，你直接用。",
+       "items": [
+        {
+         "ideaId": "notion.3ea952799bb98128a816da3b7a7d8964.v1",
+         "emoji": "📋",
+         "title": "日报周报，帮你整理好",
+         "subtitle": "把本周工作串成日报周报，方便汇报",
+         "prompt": "帮我整理这一周的工作，按公司日报周报的规范写成一份可以直接填报的周报。请先读取已连接且实际可用的日历、工作工具和相关记录，根据真实内容，简洁梳理本周的重要事情、已确认的进展、还没解决的问题，以及接下来值得关注的安排，附上必要的来源。以工作事项为主，按成果、进展、待解决问题分块，语气贴合正式汇报；不把日历上的安排当作已经完成，不把团队成果当作我的个人产出。\n先直接在聊天里给我一份简短的整理，不急着制作长篇报告或创建定时任务。如果没有可用资料，先简短说明，并引导我连接一个合适的来源或补充本周的重要事情，不凭空总结。完成第一次整理后，再问我是否希望每周收到，确认时间和范围后实际创建并检查任务。已有相似任务时先询问是否合并，后续不要把旧进展重复当作本周新增。"
+        }
+       ]
+      }
+     },
+     {
+      "messageType": "message_actions",
+      "content": {
+       "version": 1,
+       "items": [
+        {
+         "id": "idea_try:ic_e1aaee5e84f51177e0eccb0048557261:notion.3ea952799bb98128a816da3b7a7d8964.v1",
+         "actionType": "today_idea_card",
+         "emoji": "📋",
+         "label": "试一试",
+         "cardId": "ic_e1aaee5e84f51177e0eccb0048557261",
+         "ideaId": "notion.3ea952799bb98128a816da3b7a7d8964.v1"
+        },
+        {
+         "id": "idea_more:ic_e1aaee5e84f51177e0eccb0048557261",
+         "actionType": "ideas_sheet",
+         "emoji": "✦",
+         "label": "查看更多灵感",
+         "deeplink": "today://ideas"
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "scopeKey": "https://api.todayai.cn|uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "segmentId": "4f1980bd-f4d9-463c-bee4-034359bacf06",
+   "segmentOrder": 6,
+   "appliedEpoch": 29,
+   "cacheAdmission": {
+    "generation": "5963fced-8122-4b33-857a-63dc991a8980",
+    "sequence": 7
+   }
+  },
+  {
+   "id": "msg_aw_9f9847bb55bceaf5ada33046da721d48976a0151bddec86a4d2557f77b4b37d4",
+   "conversationId": "uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "threadId": "01a23464-7b3e-780c-82fe-745db9048245",
+   "cursor": "eyJ2IjoxLCJ0IjoxNzk2MTc1MzMzMDkwLCJpZCI6Im1zZ19hd185Zjk4NDdiYjU1YmNlYWY1YWRhMzMwNDZkYTcyMWQ0ODk3NmEwMTUxYmRkZWM4NmE0ZDI1NTdmNzdiNGIzN2Q0In0",
+   "role": "assistant",
+   "state": "completed",
+   "isFinal": true,
+   "originMessageId": "01a23464-7b3e-7c4c-a62a-c7c601a7e34c",
+   "originTriggerType": "asst_response",
+   "reactions": {
+    "complete": true,
+    "items": []
+   },
+   "createdAt": "2026-12-02T01:35:33.090714Z",
+   "updatedAt": "2026-12-02T01:35:33.090714Z",
+   "body": {
+    "parts": [
+     {
+      "messageType": "text",
+      "content": {
+       "text": "你好 sheep，我是小猪。这个名字挺可爱的，叫起来很亲切，像是那种会一直在旁边待着的伙伴。"
+      }
+     }
+    ]
+   },
+   "scopeKey": "https://api.todayai.cn|uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "segmentId": "4f1980bd-f4d9-463c-bee4-034359bacf06",
+   "segmentOrder": 0,
+   "appliedEpoch": 29,
+   "cacheAdmission": {
+    "generation": "5963fced-8122-4b33-857a-63dc991a8980",
+    "sequence": 1
+   }
+  },
+  {
+   "id": "msg_aw_f00dcb70302e1c53847fa3a118e4c0161775ebe5165bf46b573ecba1cef3eb13",
+   "conversationId": "uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "threadId": "01a23475-1e8b-7cc9-94c2-53fd832d5d32",
+   "cursor": "eyJ2IjoxLCJ0IjoxNzk2MTc2NDI2MTQ2LCJpZCI6Im1zZ19hd19mMDBkY2I3MDMwMmUxYzUzODQ3ZmEzYTExOGU0YzAxNjE3NzVlYmU1MTY1YmY0NmI1NzNlY2JhMWNlZjNlYjEzIn0",
+   "role": "assistant",
+   "state": "completed",
+   "isFinal": true,
+   "originMessageId": "wechat:o9cq80zARSb_Qw7g-4m7MaYMEuMY@im.wechat:7533709943957724000",
+   "originTriggerType": "asst_response",
+   "reactions": {
+    "complete": true,
+    "items": []
+   },
+   "createdAt": "2026-12-02T01:53:46.146185Z",
+   "updatedAt": "2026-12-02T01:53:46.146185Z",
+   "body": {
+    "parts": [
+     {
+      "messageType": "text",
+      "content": {
+       "text": "今天农历十月十四，离周末还有三天，适合啃硬骨头。给你三个方向挑一个：\n\n- 正事优先：CFZN 的实训装置文档，这类要交付的东西拖一天就多一天压力，趁上午精神好推一版。\n- 备考刷题：软件测试赛项的功能、性能、自动化那几套题，练一块完整模块，比零散看代码强。\n- 轻一点的：小呆羊的上架材料，整理素材、过审清单，不太费脑子但推进感强。\n\n上午做正事，下午再切轻松的，别一天全耗在文档里。"
+      }
+     }
+    ]
+   },
+   "scopeKey": "https://api.todayai.cn|uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "segmentId": "4f1980bd-f4d9-463c-bee4-034359bacf06",
+   "segmentOrder": 5,
+   "appliedEpoch": 29,
+   "cacheAdmission": {
+    "generation": "5963fced-8122-4b33-857a-63dc991a8980",
+    "sequence": 6
+   }
+  },
+  {
+   "id": "msg_idea_3bb01af47839431229ce0753420b916b",
+   "conversationId": "uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "threadId": "d6d3d49c-7972-5916-b8cb-88f57e00f919",
+   "cursor": "eyJ2IjoxLCJ0IjoxNzk2MTc1NTA4Njk1LCJpZCI6Im1zZ19pZGVhXzNiYjAxYWY0NzgzOTQzMTIyOWNlMDc1MzQyMGI5MTZiIn0",
+   "role": "assistant",
+   "state": "completed",
+   "isFinal": true,
+   "originMessageId": "msg_idea_3bb01af47839431229ce0753420b916b",
+   "originClientMessageId": "tc:idea-card:ic_7255bc38cad8068ea4ccd01e3f4cb603",
+   "originTriggerType": "inspiration_onboarding",
+   "reactions": {
+    "complete": true,
+    "items": []
+   },
+   "createdAt": "2026-12-02T01:38:28.695013Z",
+   "updatedAt": "2026-12-02T01:38:28.695013Z",
+   "body": {
+    "parts": [
+     {
+      "messageType": "idea_recommendation_card",
+      "content": {
+       "cardId": "ic_7255bc38cad8068ea4ccd01e3f4cb603",
+       "source": "onboarding",
+       "text": "可以从下面的一件小事开始，也可以直接告诉我你想做什么。",
+       "items": [
+        {
+         "ideaId": "notion.3ea952799bb980418f4cce5d6bb22921.v1",
+         "emoji": "📅",
+         "title": "连接日历，帮你安排每一天",
+         "subtitle": "早上心里有数，晚上安排明天。",
+         "prompt": "我还没有连接日历，想请你帮我管理每天的安排。请先用一张 QA 卡片询问我平时把日程记在哪里，包括当前支持连接的日历或待办工具，优先展示手机／系统日历，最后一项是让我对你口述每天做什么。以及我希望你早上几点提醒和晚上几点回顾，我可以选择不启用。我选择要连接的日历后，发送授权卡片引导我完成连接，并检查连接是否成功。如果我选择直接告诉你，就问我接下来有什么安排，帮我记录。\n确认日历连接成功后，读取我的安排并立刻帮我整理我的近期日程和未来安排。同时，按照我选择启用的项目和时间，实际创建每日定时任务：早上读取当天日程，提醒当天的安排和准备事项；晚上回顾当天已知的进展，整理明天的安排，不猜测事项是否完成。已有相似任务时询问我是否合并，避免重复创建。和我对话时保持简洁。"
+        },
+        {
+         "ideaId": "ideas.field-news.v1",
+         "emoji": "📡",
+         "title": "不错过你关心领域的重要资讯",
+         "subtitle": "与你有关的重要新闻和变化，不用亲自刷手机。",
+         "prompt": "我想持续了解自己关心领域的重要资讯。结合你对我的已有了解，确认关注方向（支持多选）、信息来源、推送时间及时区，以及我偏好的语气和内容深浅，默认每天一份，也可以调整频率。已有明确偏好的不重复询问，缺少的信息通过 QA 卡片向我确认；未指定语气时，默认亲切、直接、易懂。\n确认后，先创建定时任务，已有同类任务时优先调整，避免重复。保存并检查任务确实创建或更新成功，核对启用状态、时间、时区和频率，再执行首份资讯。不能用“现在做一份”代替创建任务，也不能只口头承诺后续推送。 如果设置失败，如实说明并尝试解决，不把首份报告的完成当作整个任务完成。\n任务描述中写清关注范围、来源、推送频率、语气，以及以下每次执行的要求：\n制作一份方便阅读和分享的 HTML 资讯简报，适合手机查看。正文以 400–600 字为目标，最多 800 字，保证两分钟以内读完。通常精选 4–6 条；重要资讯少时可以更少，不为凑数量降低质量。\n优先选择与我的关注方向相关、有实质变化的重要资讯，不堆砌热搜或信息。每条简明讲清：发生了什么、事件发生时间、为什么值得我关注，并附权威参考链接。区分事件发生时间与报道时间，不把旧闻当新进展。\n用我能理解的日常语言解释，遵循我要求的语气和内容深浅。不要罗列术语、缩写或直接搬运原文；必须使用的术语，用一句短话说明含义。说明与我的关联时要有依据，不牵强附会。\n用清晰标题、短段落、少量重点句和适当留白组织页面，避免长篇背景、重复总结和大段文字。区分已确认事实、来源观点与推测，不夸大意义。\n记录已推送的信息，每次推送前核对，避免重复；同一事件只有出现实质进展时才再次推送，并明确说明新增了什么。没有值得推送的新内容时，简短说明，不用旧闻凑数。\n确认定时任务设置成功后，立即按相同标准执行一次，交付首份 HTML 简报，并简短告知任务的频率、时间及时区。询问我对选题、语气和篇幅的反馈，据此更新任务描述，让后续推送沿用调整后的要求。"
+        },
+        {
+         "ideaId": "ideas.quick-notes.v1",
+         "emoji": "📝",
+         "title": "随手说，我帮你记下来",
+         "subtitle": "琐事和灵感帮你记好，随时找得到。",
+         "prompt": "我想把零散的想法、灵感、清单和临时信息等随手告诉你，帮我记下来。默认保存在 Today 的 memory 当中。如果已经能通过我已连接的 connector （如备忘录、flomo、notion 等）发现我已经在这里记录并且习惯一直保持到最近，才询问我是否延续过往习惯继续记录在这里。\n先邀请我说一件现在想记的事。记下来之后，把记录内容和查看位置告诉我，并说明以后怎样找回、补充或修改。"
+        },
+        {
+         "ideaId": "notion.3ea952799bb9814f92a9f5db3dcbeaee.v1",
+         "emoji": "🪞",
+         "title": "看看小猪眼中的你",
+         "subtitle": "听小猪讲讲，在我眼中的 sheep 是什么样子",
+         "prompt": "我想知道在你眼中的我是什么样子。请制作一份有设计感、方便阅读和分享的 HTML 个人画像，主题是「你眼中的我」。像一位认真观察过我的旁观者，从工作、生活、兴趣、关系、近期努力等有充分素材的方面，呈现一个立体的我。每个方面用有代表性的真实细节支撑，自然串起你的理解，不罗列资料，也不要把所有侧面归结成一个性格标签。主要关注我本身，不用写我如何使用和纠正 AI 的内容。\n动笔前，先思考：哪些事情确实与我有关？哪些对我真正重要？结合我明确表达的重视、持续投入、实际选择与取舍，决定画像的重点，不按信息数量或出现频率分配篇幅。深入理解我在意什么、正在为什么努力，而不只是概括表面行为；依据不足时，不替我定义什么最重要，也不要把你了解最多的一面当作我的全部。\n先确认素材归属：不要把他人的经历、我转述或分析的案例、代人提出的问题当作我的事情。区分“出现在我的资料里”和“属于我的生活”、“被动收到”和“主动关注”、“最近提过”和“长期在意”。短信里有很多验证码，不代表我关注相关服务；营销信息、自动通知等同样不能作为兴趣依据。归属不清的内容不写，计划和愿望不能写成已经发生的经历。\n语气亲切、平等、有分寸，也要谦逊。让准确的观察和被记住的细节带来温度，不刻意煽情、泛泛夸奖或断言内心动机。自然说明这只是基于目前接触到的片段形成的理解，区分事实与推测，不假装完全了解我。不确定的内容不编造，也不为了显得深入而补全我的故事。\n默认画像会被分享给别人：能读取的信息不代表适合展示。不要展示或推测隐私，包括健康、财务、亲密关系与冲突、精确位置、身份账号、未公开工作及他人私人信息；不要引用私聊或邮件原文。优先选择适合分享的真实细节，如兴趣、日常偏好和做事方式。仅隐去姓名仍可能暴露隐私的内容，直接舍弃；拿不准是否适合分享，也不写。\n**简洁是硬要求：页面可见正文以 500–700 字为目标，最多 800 字，素材少可以更短。** 用简短开篇、贴合内容的小标题、短段落和少量重点句组织页面，兼顾完整性与阅读节奏。优先选择 3–4 个有充分依据的侧面，不强凑维度。删去重复和空话，保留有辨识度的细节；可以有适当的可视化排版，让整体更好阅读，但不使用缺乏依据的人格评分。深度来自观察和联系，不靠增加篇幅。\n交付后，在聊天中问：“你觉得我对你的了解准确吗？有没有哪一面我还没看到，或者理解得差得很远？”我继续聊天、补充或纠正时，正常回应，并在记忆能力及规则允许的范围内更新对我的了解；除非我明确要求更新这个 HTML，否则不要修改或重新生成画像，也不要反复询问是否更新。\n只有资料非常少、几乎没有任何有效信息，比如只有设备和时区时，才直接承认目前还不够了解我，并在具备定时任务能力时设置三天后的回访任务，与我约定等了解足够后再生成画像。三天后先判断素材是否足够，不要到时间就勉强生成；无法设置任务时如实说明，也不承诺后台持续观察。\n随后询问我是否愿意通过常用应用或一些文件帮助你了解我。如果我不想连接应用或提供文件，可以像聊天一样，询问工作、生活、兴趣、MBTI 等有助于了解我的问题，每次只问一个，根据回答自然继续，不要同时问多个问题，也不要用 MBTI 代替对我的实际了解。"
+        }
+       ]
+      }
+     },
+     {
+      "messageType": "tail_bubble",
+      "content": {
+       "messageSubtype": "ideas_sheet",
+       "state": "complete",
+       "title": "查看更多灵感",
+       "deeplink": "today://ideas"
+      }
+     }
+    ]
+   },
+   "scopeKey": "https://api.todayai.cn|uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "segmentId": "4f1980bd-f4d9-463c-bee4-034359bacf06",
+   "segmentOrder": 2,
+   "appliedEpoch": 29,
+   "cacheAdmission": {
+    "generation": "5963fced-8122-4b33-857a-63dc991a8980",
+    "sequence": 3
+   }
+  }
+ ],
+ "conversationCacheMetadata": [
+  {
+   "scopeKey": "http://127.0.0.1:8787|uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "conversationId": "local-conversation",
+   "cacheSchemaVersion": 9,
+   "cacheAdmission": {
+    "generation": "6402b709-25d9-441d-ad1f-f970afb92cf3",
+    "sequence": 1
+   },
+   "updatedAt": "2026-12-02T08:47:31.185Z"
+  },
+  {
+   "scopeKey": "http://127.0.0.1:8787|uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "conversationId": "uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "cacheSchemaVersion": 9,
+   "cacheAdmission": {
+    "generation": "9888f28a-4898-48b7-8715-1c9e9938cdad",
+    "sequence": 2
+   },
+   "updatedAt": "2026-12-02T08:51:24.595Z"
+  },
+  {
+   "scopeKey": "https://api.todayai.cn|uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "conversationId": "01a2346c-5a64-7df6-a9bc-dc55ed24305b",
+   "cacheSchemaVersion": 9,
+   "cacheAdmission": {
+    "generation": "79c433f0-6402-4eff-9a2b-1973071e1253",
+    "sequence": 1
+   },
+   "updatedAt": "2026-12-02T01:48:15.050Z"
+  },
+  {
+   "scopeKey": "https://api.todayai.cn|uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "conversationId": "01a2353e-dde7-71a7-bf23-255d8535ef9d",
+   "cacheSchemaVersion": 9,
+   "cacheAdmission": {
+    "generation": "6efd0686-5473-42e4-bc15-22e3b5705979",
+    "sequence": 1
+   },
+   "updatedAt": "2026-12-02T05:33:50.835Z"
+  },
+  {
+   "scopeKey": "https://api.todayai.cn|uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "conversationId": "uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "cacheSchemaVersion": 9,
+   "cacheAdmission": {
+    "generation": "5963fced-8122-4b33-857a-63dc991a8980",
+    "sequence": 7
+   },
+   "updatedAt": "2026-12-02T07:12:20.535Z"
+  }
+ ],
+ "conversationState": [
+  {
+   "scopeKey": "http://127.0.0.1:8787|uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "conversationId": "local-conversation",
+   "activeSegmentId": "965c5524-ca16-4beb-92bc-de6305b07224",
+   "tailSegmentId": "965c5524-ca16-4beb-92bc-de6305b07224",
+   "initialized": false,
+   "updatedAt": "2026-12-02T08:47:31.181Z"
+  },
+  {
+   "scopeKey": "http://127.0.0.1:8787|uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "conversationId": "uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "activeSegmentId": "220c2b16-ebbf-40df-b1be-5933d8df0ff7",
+   "tailSegmentId": "220c2b16-ebbf-40df-b1be-5933d8df0ff7",
+   "initialized": true,
+   "updatedAt": "2026-12-02T08:51:22.404Z",
+   "historyReconciliationCursor": "1"
+  },
+  {
+   "scopeKey": "https://api.todayai.cn|uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "conversationId": "01a2346c-5a64-7df6-a9bc-dc55ed24305b",
+   "activeSegmentId": "b2c61c49-4bf7-41c6-b31c-4cf3917fc644",
+   "tailSegmentId": "b2c61c49-4bf7-41c6-b31c-4cf3917fc644",
+   "initialized": false,
+   "updatedAt": "2026-12-02T01:48:15.042Z"
+  },
+  {
+   "scopeKey": "https://api.todayai.cn|uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "conversationId": "01a2353e-dde7-71a7-bf23-255d8535ef9d",
+   "activeSegmentId": "0ff9bb0b-8d6c-443c-9422-5f962d30f4f3",
+   "tailSegmentId": "0ff9bb0b-8d6c-443c-9422-5f962d30f4f3",
+   "initialized": false,
+   "updatedAt": "2026-12-02T05:33:50.831Z"
+  },
+  {
+   "scopeKey": "https://api.todayai.cn|uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "conversationId": "uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "activeSegmentId": "4f1980bd-f4d9-463c-bee4-034359bacf06",
+   "tailSegmentId": "4f1980bd-f4d9-463c-bee4-034359bacf06",
+   "historyReconciliationCursor": "eyJ2IjoxLCJ0IjoxNzk2MTg5NjQ3Mzk5LCJpZCI6Im1zZ19hd182ZjlmNTMwYmY4NzU1NDI3MWUxMjgzYTQ5MmRhODExM2Q0ZDRlNjQyMTQ2YTlmNDVlNzNjMDRhOTI4MDc2NmZiIn0",
+   "initialized": true,
+   "updatedAt": "2026-12-02T05:49:23.927Z"
+  }
+ ],
+ "favoriteItems": [],
+ "messageSegments": [
+  {
+   "scopeKey": "http://127.0.0.1:8787|uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "conversationId": "local-conversation",
+   "id": "965c5524-ca16-4beb-92bc-de6305b07224",
+   "oldestOrder": 0,
+   "newestOrder": 0,
+   "cachedOldestOrder": 0,
+   "cachedNewestOrder": 0,
+   "olderCursor": "2",
+   "newerCursor": "2",
+   "hasMoreOlder": true,
+   "hasMoreNewer": false,
+   "createdAt": "2026-12-02T08:47:31.181Z",
+   "updatedAt": "2026-12-02T08:47:31.181Z"
+  },
+  {
+   "scopeKey": "http://127.0.0.1:8787|uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "conversationId": "local-conversation",
+   "id": "ff93b9de-490d-49f6-b8ee-16cb49030b18",
+   "oldestOrder": 0,
+   "newestOrder": 0,
+   "cachedOldestOrder": 0,
+   "cachedNewestOrder": 0,
+   "olderCursor": "2",
+   "newerCursor": "2",
+   "hasMoreOlder": true,
+   "hasMoreNewer": false,
+   "createdAt": "2026-12-02T08:47:31.169Z",
+   "updatedAt": "2026-12-02T08:47:31.169Z"
+  },
+  {
+   "scopeKey": "http://127.0.0.1:8787|uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "conversationId": "uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "id": "220c2b16-ebbf-40df-b1be-5933d8df0ff7",
+   "oldestOrder": 0,
+   "newestOrder": 1,
+   "cachedOldestOrder": 0,
+   "cachedNewestOrder": 1,
+   "olderCursor": null,
+   "newerCursor": "2",
+   "hasMoreOlder": false,
+   "hasMoreNewer": false,
+   "createdAt": "2026-12-02T08:51:00.331Z",
+   "updatedAt": "2026-12-02T08:51:24.482Z"
+  },
+  {
+   "scopeKey": "https://api.todayai.cn|uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "conversationId": "01a2346c-5a64-7df6-a9bc-dc55ed24305b",
+   "id": "b2c61c49-4bf7-41c6-b31c-4cf3917fc644",
+   "oldestOrder": 0,
+   "newestOrder": 0,
+   "cachedOldestOrder": 0,
+   "cachedNewestOrder": 0,
+   "olderCursor": "eyJ2IjoxLCJ0IjoxNzk2MTc2MTA3MzQ0LCJpZCI6Im1zZ19hd18zNjkxYzE3MzJiMDU3OTIzMDg4MzQ3ZmYzNzJhZmFhOGM5MzU5ZDZkZjhjZDVhMTIwZGUyMGU5MmU2OTMxMmQ0In0",
+   "newerCursor": "eyJ2IjoxLCJ0IjoxNzk2MTc2MTA3MzQ0LCJpZCI6Im1zZ19hd18zNjkxYzE3MzJiMDU3OTIzMDg4MzQ3ZmYzNzJhZmFhOGM5MzU5ZDZkZjhjZDVhMTIwZGUyMGU5MmU2OTMxMmQ0In0",
+   "hasMoreOlder": true,
+   "hasMoreNewer": false,
+   "createdAt": "2026-12-02T01:48:15.042Z",
+   "updatedAt": "2026-12-02T01:48:15.042Z"
+  },
+  {
+   "scopeKey": "https://api.todayai.cn|uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "conversationId": "01a2353e-dde7-71a7-bf23-255d8535ef9d",
+   "id": "0ff9bb0b-8d6c-443c-9422-5f962d30f4f3",
+   "oldestOrder": 0,
+   "newestOrder": 0,
+   "cachedOldestOrder": 0,
+   "cachedNewestOrder": 0,
+   "olderCursor": "eyJ2IjoxLCJ0IjoxNzk2MTg5NjQzMjUyLCJpZCI6Im1zZ19hd184ZjQzNTczMzA1ODE3NDhhMWY2Mzc3ZmQwMzlkODI5MDgzMDg5NjBlYTBkODk3ZTViM2JkOWI2MzU1YzYzMWYyIn0",
+   "newerCursor": "eyJ2IjoxLCJ0IjoxNzk2MTg5NjQzMjUyLCJpZCI6Im1zZ19hd184ZjQzNTczMzA1ODE3NDhhMWY2Mzc3ZmQwMzlkODI5MDgzMDg5NjBlYTBkODk3ZTViM2JkOWI2MzU1YzYzMWYyIn0",
+   "hasMoreOlder": true,
+   "hasMoreNewer": false,
+   "createdAt": "2026-12-02T05:33:50.831Z",
+   "updatedAt": "2026-12-02T05:33:50.831Z"
+  },
+  {
+   "scopeKey": "https://api.todayai.cn|uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "conversationId": "uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "id": "4f1980bd-f4d9-463c-bee4-034359bacf06",
+   "oldestOrder": 0,
+   "newestOrder": 6,
+   "cachedOldestOrder": 0,
+   "cachedNewestOrder": 6,
+   "olderCursor": "eyJ2IjoxLCJ0IjoxNzk2MTc1MzMzMDkwLCJpZCI6Im1zZ19hd185Zjk4NDdiYjU1YmNlYWY1YWRhMzMwNDZkYTcyMWQ0ODk3NmEwMTUxYmRkZWM4NmE0ZDI1NTdmNzdiNGIzN2Q0In0",
+   "newerCursor": "eyJ2IjoxLCJ0IjoxNzk2MTg5NjQ3Mzk5LCJpZCI6Im1zZ19hd182ZjlmNTMwYmY4NzU1NDI3MWUxMjgzYTQ5MmRhODExM2Q0ZDRlNjQyMTQ2YTlmNDVlNzNjMDRhOTI4MDc2NmZiIn0",
+   "hasMoreOlder": false,
+   "hasMoreNewer": false,
+   "createdAt": "2026-12-02T06:35:45.150Z",
+   "updatedAt": "2026-12-02T07:12:20.499Z"
+  }
+ ],
+ "pendingOutbounds": [
+  {
+   "scopeKey": "http://127.0.0.1:8787|uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "authSubject": "uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "conversationId": "uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "clientMessageId": "00001M8TWSHQNY3M842J4KBB1ARVH",
+   "canonicalPayload": {
+    "body": {
+     "parts": [
+      {
+       "id": "6008c572-22c3-4dc0-8a7d-2a980c3da7e1",
+       "type": "text",
+       "text": "你好，用一句话介绍你自己"
+      }
+     ]
+    },
+    "clientMessageId": "00001M8TWSHQNY3M842J4KBB1ARVH",
+    "isMainChat": true
+   },
+   "payloadDigest": "sha256:6d1377f53cf306300e1df6db2c8987f8161b4611384016d91bb13929d12b566a",
+   "state": "accepted",
+   "attempt": 1,
+   "createdAt": "2026-12-02T08:09:02.528Z",
+   "updatedAt": "2026-12-02T08:09:02.528Z",
+   "lastError": "canonicalMessage does not reconcile the persisted outbound: /v1/messages"
+  },
+  {
+   "scopeKey": "http://127.0.0.1:8787|uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "authSubject": "uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "conversationId": "uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "clientMessageId": "00001M8TWXKCKN8N4BWJG01QF3YMP",
+   "canonicalPayload": {
+    "body": {
+     "parts": [
+      {
+       "id": "925a7eaf-ae5e-4801-959b-5c9394c74789",
+       "type": "text",
+       "text": "第二条：今天几号"
+      }
+     ]
+    },
+    "clientMessageId": "00001M8TWXKCKN8N4BWJG01QF3YMP",
+    "isMainChat": true
+   },
+   "payloadDigest": "sha256:0f8440b825858ba5d9f11178086269c55263a814e5b5619cdc9dfb96561e23ae",
+   "state": "accepted",
+   "attempt": 1,
+   "createdAt": "2026-12-02T08:11:15.322Z",
+   "updatedAt": "2026-12-02T08:11:15.322Z",
+   "lastError": "canonicalMessage does not reconcile the persisted outbound: /v1/messages"
+  },
+  {
+   "scopeKey": "http://127.0.0.1:8787|uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "authSubject": "uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "conversationId": "uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "clientMessageId": "00001M8TWZ50SBN5M5RNZR6A8R7BT",
+   "canonicalPayload": {
+    "body": {
+     "parts": [
+      {
+       "id": "8ba761ec-0547-4242-aa79-47086e0bb72a",
+       "type": "text",
+       "text": "第三句：用一句话介绍你自己"
+      }
+     ]
+    },
+    "clientMessageId": "00001M8TWZ50SBN5M5RNZR6A8R7BT",
+    "isMainChat": true
+   },
+   "payloadDigest": "sha256:10f59e644c73be7bea2551905940f2162c9bf24083d4570542a48a8691cf0cf8",
+   "state": "accepted",
+   "attempt": 1,
+   "createdAt": "2026-12-02T08:12:06.132Z",
+   "updatedAt": "2026-12-02T08:12:06.132Z",
+   "lastError": "canonicalMessage does not reconcile the persisted outbound: /v1/messages"
+  },
+  {
+   "scopeKey": "http://127.0.0.1:8787|uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "authSubject": "uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "conversationId": "uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "clientMessageId": "00001M8TX1F1HG2BHAGAB53KTYZ3D",
+   "canonicalPayload": {
+    "body": {
+     "parts": [
+      {
+       "id": "c3816c14-6c78-411e-b52e-979a8552356e",
+       "type": "text",
+       "text": "第四句：今天星期几？"
+      }
+     ]
+    },
+    "clientMessageId": "00001M8TX1F1HG2BHAGAB53KTYZ3D",
+    "isMainChat": true
+   },
+   "payloadDigest": "sha256:28da7d0d0bf5b845654797843cd3ce14988e9d8f4afda1dd05cc40781850c7cb",
+   "state": "accepted",
+   "attempt": 1,
+   "createdAt": "2026-12-02T08:13:21.911Z",
+   "updatedAt": "2026-12-02T08:13:21.911Z",
+   "lastError": "canonicalMessage does not reconcile the persisted outbound: /v1/messages"
+  },
+  {
+   "scopeKey": "http://127.0.0.1:8787|uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "authSubject": "uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "conversationId": "uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "clientMessageId": "00001M8TX4E88KEBVS0PAQGP8S63E",
+   "canonicalPayload": {
+    "body": {
+     "parts": [
+      {
+       "id": "d72dd12f-bbaa-4e6f-8e2a-3207e2723caa",
+       "type": "text",
+       "text": "第五句：1+1 等于几？"
+      }
+     ]
+    },
+    "clientMessageId": "00001M8TX4E88KEBVS0PAQGP8S63E",
+    "isMainChat": true
+   },
+   "payloadDigest": "sha256:64fa526224b9bb411e47788d55a453abec7bed2d3c68eab12913b9f882514428",
+   "state": "accepted",
+   "attempt": 1,
+   "createdAt": "2026-12-02T08:14:59.417Z",
+   "updatedAt": "2026-12-02T08:14:59.417Z",
+   "lastError": "canonicalMessage does not reconcile the persisted outbound: /v1/messages"
+  },
+  {
+   "scopeKey": "http://127.0.0.1:8787|uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "authSubject": "uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "conversationId": "uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "clientMessageId": "00001M8TXH9Q9WHRJTV132RP54S2W",
+   "canonicalPayload": {
+    "body": {
+     "parts": [
+      {
+       "id": "c1df6382-686c-494e-9fe1-7b51eee686ab",
+       "type": "text",
+       "text": "测试历史格式"
+      }
+     ]
+    },
+    "clientMessageId": "00001M8TXH9Q9WHRJTV132RP54S2W",
+    "isMainChat": true
+   },
+   "payloadDigest": "sha256:123f7e587fc9dcfdb4edacc87d3628a28f5e65c1ed539410b2b6f2bc2dae803e",
+   "state": "accepted",
+   "attempt": 1,
+   "createdAt": "2026-12-02T08:22:00.800Z",
+   "updatedAt": "2026-12-02T08:22:00.800Z",
+   "lastError": "Accepted response did not include a valid canonicalMessage: /v1/messages"
+  },
+  {
+   "scopeKey": "http://127.0.0.1:8787|uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "authSubject": "uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "conversationId": "uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "clientMessageId": "00001M8TXMSJWQ466PSVQVWN9H71M",
+   "canonicalPayload": {
+    "body": {
+     "parts": [
+      {
+       "id": "b810e3a3-290c-4331-9a35-cd867f0713ce",
+       "type": "text",
+       "text": "最后测试：你好"
+      }
+     ]
+    },
+    "clientMessageId": "00001M8TXMSJWQ466PSVQVWN9H71M",
+    "isMainChat": true
+   },
+   "payloadDigest": "sha256:4de49e5fa5ee8273a26612c21388e895e9be3180763db272961e557b24e4412c",
+   "state": "accepted",
+   "attempt": 1,
+   "createdAt": "2026-12-02T08:23:55.357Z",
+   "updatedAt": "2026-12-02T08:23:55.357Z",
+   "lastError": "Accepted response did not include a valid canonicalMessage: /v1/messages"
+  },
+  {
+   "scopeKey": "http://127.0.0.1:8787|uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "authSubject": "uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "conversationId": "uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "clientMessageId": "00001M8TXSBAHYRHGBE927BH22WJX",
+   "canonicalPayload": {
+    "body": {
+     "parts": [
+      {
+       "id": "436f6edc-e71c-4818-8f7b-02e8d13415ea",
+       "type": "text",
+       "text": "最终验证：你好"
+      }
+     ]
+    },
+    "clientMessageId": "00001M8TXSBAHYRHGBE927BH22WJX",
+    "isMainChat": true
+   },
+   "payloadDigest": "sha256:526d798493cc6b9cdb84b2dd420b80a5737083ad816ba1feac5194d2dc984e56",
+   "state": "accepted",
+   "attempt": 1,
+   "createdAt": "2026-12-02T08:26:24.680Z",
+   "updatedAt": "2026-12-02T08:26:24.680Z",
+   "lastError": "canonicalMessage does not reconcile the persisted outbound: /v1/messages"
+  },
+  {
+   "scopeKey": "http://127.0.0.1:8787|uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "authSubject": "uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "conversationId": "uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "clientMessageId": "00001M8TXZ9HKHRGD8D8W24MEQV3X",
+   "canonicalPayload": {
+    "body": {
+     "parts": [
+      {
+       "id": "6f02c3a0-c695-45c0-b8dc-3245a68796a3",
+       "type": "text",
+       "text": "格式A测试"
+      }
+     ]
+    },
+    "clientMessageId": "00001M8TXZ9HKHRGD8D8W24MEQV3X",
+    "isMainChat": true
+   },
+   "payloadDigest": "sha256:8f73df66cbfa12ba889dbaaae15c916b7dd8458a1918f3d9d193dbadb4acb894",
+   "state": "accepted",
+   "attempt": 1,
+   "createdAt": "2026-12-02T08:29:39.393Z",
+   "updatedAt": "2026-12-02T08:29:39.393Z",
+   "lastError": "canonicalMessage does not reconcile the persisted outbound: /v1/messages"
+  },
+  {
+   "scopeKey": "http://127.0.0.1:8787|uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "authSubject": "uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "conversationId": "uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "clientMessageId": "00001M8TY2N77Z3GD9M81TP7C9V8D",
+   "canonicalPayload": {
+    "body": {
+     "parts": [
+      {
+       "id": "6cbc5e88-4458-48d7-9e0c-1ec15c5b82fb",
+       "type": "text",
+       "text": "legacy测试"
+      }
+     ]
+    },
+    "clientMessageId": "00001M8TY2N77Z3GD9M81TP7C9V8D",
+    "isMainChat": true
+   },
+   "payloadDigest": "sha256:59dc287a126acadd0afefd16454101ca576c2c4b4745cda7ca9b4a220d84d619",
+   "state": "accepted",
+   "attempt": 1,
+   "createdAt": "2026-12-02T08:31:29.653Z",
+   "updatedAt": "2026-12-02T08:31:29.653Z",
+   "lastError": "canonicalMessage does not reconcile the persisted outbound: /v1/messages"
+  },
+  {
+   "scopeKey": "http://127.0.0.1:8787|uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "authSubject": "uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "conversationId": "uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "clientMessageId": "00001M8TY54CH62C6D6CT5YK6SERY",
+   "canonicalPayload": {
+    "body": {
+     "parts": [
+      {
+       "id": "5ac9afda-562e-490f-a3df-e299ab8bf807",
+       "type": "text",
+       "text": "对象格式测试"
+      }
+     ]
+    },
+    "clientMessageId": "00001M8TY54CH62C6D6CT5YK6SERY",
+    "isMainChat": true
+   },
+   "payloadDigest": "sha256:b96556b07fed6cb5c1f36c1168883bf70054dd2943bf37afd4f378f485000e43",
+   "state": "accepted",
+   "attempt": 1,
+   "createdAt": "2026-12-02T08:32:50.668Z",
+   "updatedAt": "2026-12-02T08:32:50.668Z",
+   "lastError": "canonicalMessage does not reconcile the persisted outbound: /v1/messages"
+  },
+  {
+   "scopeKey": "http://127.0.0.1:8787|uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "authSubject": "uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "conversationId": "uzoVf70fnaWI19MxW7VHbXBABEndkvMZ",
+   "clientMessageId": "00001M8TYZXNC9CY0QTXZVSCHNG8G",
+   "canonicalPayload": {
+    "body": {
+     "parts": [
+      {
+       "id": "03de937e-9d65-4908-985c-b377d8cde53a",
+       "type": "text",
+       "text": "结构化测试：你好"
+      }
+     ]
+    },
+    "clientMessageId": "00001M8TYZXNC9CY0QTXZVSCHNG8G",
+    "isMainChat": true
+   },
+   "payloadDigest": "sha256:d9f8f3ffd152965215c8b8ee9a16269a9816a81c6a96b9613797b5a99d2cbbde",
+   "state": "accepted",
+   "attempt": 1,
+   "createdAt": "2026-12-02T08:47:28.502Z",
+   "updatedAt": "2026-12-02T08:47:28.502Z",
+   "lastError": "canonicalMessage does not reconcile the persisted outbound: /v1/messages"
+  }
+ ],
+ "threadSuppressions": []
+}

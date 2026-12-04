@@ -1,0 +1,99 @@
+{
+  "apps": [
+    "web"
+  ],
+  "workspacePackagesReferenced": [
+    {
+      "name": "@today-web/today-web-jsapi",
+      "version": "workspace:*"
+    },
+    {
+      "name": "@todayai-labs/analytics",
+      "version": "workspace:*"
+    },
+    {
+      "name": "@todayai-labs/api-client",
+      "version": "workspace:*"
+    },
+    {
+      "name": "@todayai-labs/auth-client",
+      "version": "workspace:*"
+    },
+    {
+      "name": "@todayai-labs/consts",
+      "version": "workspace:*"
+    },
+    {
+      "name": "@todayai-labs/demo-mode",
+      "version": "workspace:*"
+    },
+    {
+      "name": "@todayai-labs/i18n-patch",
+      "version": "workspace:*"
+    },
+    {
+      "name": "@todayai-labs/language",
+      "version": "workspace:*"
+    },
+    {
+      "name": "@todayai-labs/opal-icons",
+      "version": "workspace:*"
+    },
+    {
+      "name": "@todayai-labs/opal-shell-geometry",
+      "version": "workspace:*"
+    },
+    {
+      "name": "@todayai-labs/opal-tokens",
+      "version": "workspace:*"
+    },
+    {
+      "name": "@todayai-labs/opal-ui",
+      "version": "workspace:*"
+    },
+    {
+      "name": "@todayai-labs/platform-interface",
+      "version": "workspace:*"
+    },
+    {
+      "name": "@todayai-labs/realtime-contract",
+      "version": "workspace:*"
+    },
+    {
+      "name": "@todayai-labs/socket",
+      "version": "workspace:*"
+    },
+    {
+      "name": "@todayai-labs/today-client-cards",
+      "version": "workspace:*"
+    },
+    {
+      "name": "@todayai-labs/today-widget-runtime",
+      "version": "workspace:*"
+    },
+    {
+      "name": "@todayai-labs/utils",
+      "version": "workspace:*"
+    },
+    {
+      "name": "@todayai-labs/web-extend-adapter",
+      "version": "workspace:*"
+    },
+    {
+      "name": "@todayai-labs/webview-bridge",
+      "version": "workspace:*"
+    },
+    {
+      "name": "@todayai-labs/storybook",
+      "version": "workspace:*"
+    },
+    {
+      "name": "@todayai-labs/tsconfig",
+      "version": "workspace:*"
+    },
+    {
+      "name": "@todayai-labs/vars",
+      "version": "workspace:*"
+    }
+  ]
+}

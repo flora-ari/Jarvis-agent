@@ -1,0 +1,11 @@
+
+const ACCOUNT_SYSTEM_AUTHORIZATION_LOG_CATEGORY = 'account.system-auth';
+const SYSTEM_AUTH_CALLBACK_SCHEME = 'today-connector';
+const SYSTEM_AUTH_PROVIDERS = new Set([
+    'google',
+    'microsoft'
+]);
+
+;
+
+export { ACCOUNT_SYSTEM_AUTHORIZATION_LOG_CATEGORY, SYSTEM_AUTH_CALLBACK_SCHEME, SYSTEM_AUTH_PROVIDERS };

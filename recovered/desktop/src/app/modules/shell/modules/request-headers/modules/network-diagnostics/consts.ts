@@ -1,0 +1,10 @@
+
+const NETWORK_REQUEST_LIMIT = 512;
+const NETWORK_REQUEST_MAX_AGE_MS = 60 * 60 * 1000;
+const NETWORK_REQUEST_SWEEP_MS = 60 * 1000;
+const REQUEST_ID_PATTERN = /^[\da-f]{8}-[\da-f]{4}-[\da-f]{4}-[\da-f]{4}-[\da-f]{12}$/i;
+const TRACEPARENT_PATTERN = /^00-([\da-f]{32})-([\da-f]{16})-[\da-f]{2}$/;
+
+;
+
+export { NETWORK_REQUEST_LIMIT, NETWORK_REQUEST_MAX_AGE_MS, NETWORK_REQUEST_SWEEP_MS, REQUEST_ID_PATTERN, TRACEPARENT_PATTERN };

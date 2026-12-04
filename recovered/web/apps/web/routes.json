@@ -1,0 +1,776 @@
+[
+  {
+    "url": "/accept-invitation/[id]",
+    "appPath": "/(app)/(auth)/accept-invitation/[id]/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(auth)/accept-invitation/[id]/page.js"
+  },
+  {
+    "url": "/callback",
+    "appPath": "/(app)/(auth)/callback/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(auth)/callback/page.js"
+  },
+  {
+    "url": "/forget-password",
+    "appPath": "/(app)/(auth)/forget-password/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(auth)/forget-password/page.js"
+  },
+  {
+    "url": "/login/desktop-auth",
+    "appPath": "/(app)/(auth)/login/desktop-auth/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(auth)/login/desktop-auth/page.js"
+  },
+  {
+    "url": "/login",
+    "appPath": "/(app)/(auth)/login/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(auth)/login/page.js"
+  },
+  {
+    "url": "/login/popup-callback",
+    "appPath": "/(app)/(auth)/login/popup-callback/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(auth)/login/popup-callback/page.js"
+  },
+  {
+    "url": "/reset-password",
+    "appPath": "/(app)/(auth)/reset-password/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(auth)/reset-password/page.js"
+  },
+  {
+    "url": "/two-factor/otp",
+    "appPath": "/(app)/(auth)/two-factor/otp/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(auth)/two-factor/otp/page.js"
+  },
+  {
+    "url": "/two-factor",
+    "appPath": "/(app)/(auth)/two-factor/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(auth)/two-factor/page.js"
+  },
+  {
+    "url": "/feed/[[...batchId]]",
+    "appPath": "/(app)/(authenticated-chromeless)/(feed-canvas)/feed/[[...batchId]]/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(authenticated-chromeless)/(feed-canvas)/feed/[[...batchId]]/page.js"
+  },
+  {
+    "url": "/feeds",
+    "appPath": "/(app)/(authenticated-chromeless)/(feed-canvas)/feeds/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(authenticated-chromeless)/(feed-canvas)/feeds/page.js"
+  },
+  {
+    "url": "/artifact-preview",
+    "appPath": "/(app)/(authenticated-chromeless)/artifact-preview/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(authenticated-chromeless)/artifact-preview/page.js"
+  },
+  {
+    "url": "/browser-viewer",
+    "appPath": "/(app)/(authenticated-chromeless)/browser-viewer/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(authenticated-chromeless)/browser-viewer/page.js"
+  },
+  {
+    "url": "/file-preview/[...path]",
+    "appPath": "/(app)/(authenticated-chromeless)/file-preview/[...path]/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(authenticated-chromeless)/file-preview/[...path]/page.js"
+  },
+  {
+    "url": "/markdown/[...path]",
+    "appPath": "/(app)/(authenticated-chromeless)/markdown/[...path]/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(authenticated-chromeless)/markdown/[...path]/page.js"
+  },
+  {
+    "url": "/settings-panel",
+    "appPath": "/(app)/(authenticated-chromeless)/settings-panel/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(authenticated-chromeless)/settings-panel/page.js"
+  },
+  {
+    "url": "/account",
+    "appPath": "/(app)/(dashboard)/account/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(dashboard)/account/page.js"
+  },
+  {
+    "url": "/admin/[[...path]]",
+    "appPath": "/(app)/(dashboard)/admin/[[...path]]/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(dashboard)/admin/[[...path]]/page.js"
+  },
+  {
+    "url": "/legacy/connections",
+    "appPath": "/(app)/(dashboard)/legacy/connections/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(dashboard)/legacy/connections/page.js"
+  },
+  {
+    "url": "/legacy/devices/approve",
+    "appPath": "/(app)/(dashboard)/legacy/devices/approve/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(dashboard)/legacy/devices/approve/page.js"
+  },
+  {
+    "url": "/legacy/devices/denied",
+    "appPath": "/(app)/(dashboard)/legacy/devices/denied/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(dashboard)/legacy/devices/denied/page.js"
+  },
+  {
+    "url": "/legacy/devices",
+    "appPath": "/(app)/(dashboard)/legacy/devices/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(dashboard)/legacy/devices/page.js"
+  },
+  {
+    "url": "/legacy/devices/success",
+    "appPath": "/(app)/(dashboard)/legacy/devices/success/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(dashboard)/legacy/devices/success/page.js"
+  },
+  {
+    "url": "/dev-test",
+    "appPath": "/(app)/(dev)/dev-test/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(dev)/dev-test/page.js"
+  },
+  {
+    "url": "/app-permissions",
+    "appPath": "/(app)/(legal)/app-permissions/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(legal)/app-permissions/page.js"
+  },
+  {
+    "url": "/license",
+    "appPath": "/(app)/(legal)/license/route",
+    "kind": "route",
+    "builtFile": "server/app/(app)/(legal)/license/route.js"
+  },
+  {
+    "url": "/personal-info",
+    "appPath": "/(app)/(legal)/personal-info/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(legal)/personal-info/page.js"
+  },
+  {
+    "url": "/privacy",
+    "appPath": "/(app)/(legal)/privacy/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(legal)/privacy/page.js"
+  },
+  {
+    "url": "/support",
+    "appPath": "/(app)/(legal)/support/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(legal)/support/page.js"
+  },
+  {
+    "url": "/terms",
+    "appPath": "/(app)/(legal)/terms/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(legal)/terms/page.js"
+  },
+  {
+    "url": "/third-party-sharing",
+    "appPath": "/(app)/(legal)/third-party-sharing/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(legal)/third-party-sharing/page.js"
+  },
+  {
+    "url": "/browser",
+    "appPath": "/(app)/(main-app)/(opal)/browser/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(main-app)/(opal)/browser/page.js"
+  },
+  {
+    "url": "/calendar",
+    "appPath": "/(app)/(main-app)/(opal)/calendar/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(main-app)/(opal)/calendar/page.js"
+  },
+  {
+    "url": "/chat",
+    "appPath": "/(app)/(main-app)/(opal)/chat/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(main-app)/(opal)/chat/page.js"
+  },
+  {
+    "url": "/diaries",
+    "appPath": "/(app)/(main-app)/(opal)/diaries/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(main-app)/(opal)/diaries/page.js"
+  },
+  {
+    "url": "/diary/[date]",
+    "appPath": "/(app)/(main-app)/(opal)/diary/[date]/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(main-app)/(opal)/diary/[date]/page.js"
+  },
+  {
+    "url": "/health/notes/[id]",
+    "appPath": "/(app)/(main-app)/(opal)/health/notes/[id]/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(main-app)/(opal)/health/notes/[id]/page.js"
+  },
+  {
+    "url": "/health",
+    "appPath": "/(app)/(main-app)/(opal)/health/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(main-app)/(opal)/health/page.js"
+  },
+  {
+    "url": "/health/reports",
+    "appPath": "/(app)/(main-app)/(opal)/health/reports/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(main-app)/(opal)/health/reports/page.js"
+  },
+  {
+    "url": "/health/signals",
+    "appPath": "/(app)/(main-app)/(opal)/health/signals/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(main-app)/(opal)/health/signals/page.js"
+  },
+  {
+    "url": "/memories/[...id]",
+    "appPath": "/(app)/(main-app)/(opal)/memories/[...id]/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(main-app)/(opal)/memories/[...id]/page.js"
+  },
+  {
+    "url": "/memories/audio-notes/[recordingId]",
+    "appPath": "/(app)/(main-app)/(opal)/memories/audio-notes/[recordingId]/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(main-app)/(opal)/memories/audio-notes/[recordingId]/page.js"
+  },
+  {
+    "url": "/memories/audio-notes",
+    "appPath": "/(app)/(main-app)/(opal)/memories/audio-notes/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(main-app)/(opal)/memories/audio-notes/page.js"
+  },
+  {
+    "url": "/memories",
+    "appPath": "/(app)/(main-app)/(opal)/memories/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(main-app)/(opal)/memories/page.js"
+  },
+  {
+    "url": "/memories/phone-calls/[callId]",
+    "appPath": "/(app)/(main-app)/(opal)/memories/phone-calls/[callId]/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(main-app)/(opal)/memories/phone-calls/[callId]/page.js"
+  },
+  {
+    "url": "/memories/phone-calls",
+    "appPath": "/(app)/(main-app)/(opal)/memories/phone-calls/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(main-app)/(opal)/memories/phone-calls/page.js"
+  },
+  {
+    "url": "/ongoing/[id]",
+    "appPath": "/(app)/(main-app)/(opal)/ongoing/[id]/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(main-app)/(opal)/ongoing/[id]/page.js"
+  },
+  {
+    "url": "/ongoing",
+    "appPath": "/(app)/(main-app)/(opal)/ongoing/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(main-app)/(opal)/ongoing/page.js"
+  },
+  {
+    "url": "/",
+    "appPath": "/(app)/(main-app)/(opal)/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(main-app)/(opal)/page.js"
+  },
+  {
+    "url": "/profile/about",
+    "appPath": "/(app)/(main-app)/(opal)/profile/about/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(main-app)/(opal)/profile/about/page.js"
+  },
+  {
+    "url": "/profile",
+    "appPath": "/(app)/(main-app)/(opal)/profile/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(main-app)/(opal)/profile/page.js"
+  },
+  {
+    "url": "/rapport",
+    "appPath": "/(app)/(main-app)/(opal)/rapport/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(main-app)/(opal)/rapport/page.js"
+  },
+  {
+    "url": "/routines/[id]",
+    "appPath": "/(app)/(main-app)/(opal)/routines/[id]/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(main-app)/(opal)/routines/[id]/page.js"
+  },
+  {
+    "url": "/routines",
+    "appPath": "/(app)/(main-app)/(opal)/routines/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(main-app)/(opal)/routines/page.js"
+  },
+  {
+    "url": "/tasks/[id]",
+    "appPath": "/(app)/(main-app)/(opal)/tasks/[id]/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(main-app)/(opal)/tasks/[id]/page.js"
+  },
+  {
+    "url": "/tasks/new",
+    "appPath": "/(app)/(main-app)/(opal)/tasks/new/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(main-app)/(opal)/tasks/new/page.js"
+  },
+  {
+    "url": "/tasks",
+    "appPath": "/(app)/(main-app)/(opal)/tasks/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(main-app)/(opal)/tasks/page.js"
+  },
+  {
+    "url": "/tasks/routines/[id]",
+    "appPath": "/(app)/(main-app)/(opal)/tasks/routines/[id]/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(main-app)/(opal)/tasks/routines/[id]/page.js"
+  },
+  {
+    "url": "/today-v3",
+    "appPath": "/(app)/(main-app)/(opal)/today-v3/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(main-app)/(opal)/today-v3/page.js"
+  },
+  {
+    "url": "/today",
+    "appPath": "/(app)/(main-app)/(opal)/today/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(main-app)/(opal)/today/page.js"
+  },
+  {
+    "url": "/today/v1",
+    "appPath": "/(app)/(main-app)/(opal)/today/v1/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(main-app)/(opal)/today/v1/page.js"
+  },
+  {
+    "url": "/oauth/consent",
+    "appPath": "/(app)/(oauth)/oauth/consent/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(oauth)/oauth/consent/page.js"
+  },
+  {
+    "url": "/oauth/popup/callback",
+    "appPath": "/(app)/(oauth)/oauth/popup/callback/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(oauth)/oauth/popup/callback/page.js"
+  },
+  {
+    "url": "/oauth/popup/preparing",
+    "appPath": "/(app)/(oauth)/oauth/popup/preparing/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(oauth)/oauth/popup/preparing/page.js"
+  },
+  {
+    "url": "/oauth/select-account",
+    "appPath": "/(app)/(oauth)/oauth/select-account/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(oauth)/oauth/select-account/page.js"
+  },
+  {
+    "url": "/oauth/select-organization",
+    "appPath": "/(app)/(oauth)/oauth/select-organization/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(oauth)/oauth/select-organization/page.js"
+  },
+  {
+    "url": "/pay-package",
+    "appPath": "/(app)/(paywall)/pay-package/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(paywall)/pay-package/page.js"
+  },
+  {
+    "url": "/connect/telegram",
+    "appPath": "/(app)/(public)/connect/telegram/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(public)/connect/telegram/page.js"
+  },
+  {
+    "url": "/downloads/ios-early-access/apply",
+    "appPath": "/(app)/(public)/downloads/ios-early-access/apply/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(public)/downloads/ios-early-access/apply/page.js"
+  },
+  {
+    "url": "/downloads/ios-early-access",
+    "appPath": "/(app)/(public)/downloads/ios-early-access/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(public)/downloads/ios-early-access/page.js"
+  },
+  {
+    "url": "/downloads",
+    "appPath": "/(app)/(public)/downloads/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(public)/downloads/page.js"
+  },
+  {
+    "url": "/landing",
+    "appPath": "/(app)/(public)/landing/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(public)/landing/page.js"
+  },
+  {
+    "url": "/share/[encodedUrl]",
+    "appPath": "/(app)/(public)/share/[encodedUrl]/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(public)/share/[encodedUrl]/page.js"
+  },
+  {
+    "url": "/share/m/[token]",
+    "appPath": "/(app)/(public)/share/m/[token]/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(public)/share/m/[token]/page.js"
+  },
+  {
+    "url": "/share",
+    "appPath": "/(app)/(public)/share/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(public)/share/page.js"
+  },
+  {
+    "url": "/thanks",
+    "appPath": "/(app)/(public)/thanks/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(public)/thanks/page.js"
+  },
+  {
+    "url": "/waitlist",
+    "appPath": "/(app)/(public)/waitlist/page",
+    "kind": "page",
+    "builtFile": "server/app/(app)/(public)/waitlist/page.js"
+  },
+  {
+    "url": "/connectors/dingtalk/cli-access-request",
+    "appPath": "/(connector-auth)/connectors/dingtalk/cli-access-request/page",
+    "kind": "page",
+    "builtFile": "server/app/(connector-auth)/connectors/dingtalk/cli-access-request/page.js"
+  },
+  {
+    "url": "/notifications-demo",
+    "appPath": "/(today-demo-manager)/notifications-demo/page",
+    "kind": "page",
+    "builtFile": "server/app/(today-demo-manager)/notifications-demo/page.js"
+  },
+  {
+    "url": "/today-demo",
+    "appPath": "/(today-demo-manager)/today-demo/page",
+    "kind": "page",
+    "builtFile": "server/app/(today-demo-manager)/today-demo/page.js"
+  },
+  {
+    "url": "/today-demo/scene",
+    "appPath": "/(today-demo-scene)/today-demo/scene/page",
+    "kind": "page",
+    "builtFile": "server/app/(today-demo-scene)/today-demo/scene/page.js"
+  },
+  {
+    "url": "/.well-known/apple-app-site-association",
+    "appPath": "/.well-known/apple-app-site-association/route",
+    "kind": "route",
+    "builtFile": "server/app/.well-known/apple-app-site-association/route.js"
+  },
+  {
+    "url": "/.well-known/assetlinks.json",
+    "appPath": "/.well-known/assetlinks.json/route",
+    "kind": "route",
+    "builtFile": "server/app/.well-known/assetlinks.json/route.js"
+  },
+  {
+    "url": "/_global-error",
+    "appPath": "/_global-error/page",
+    "kind": "page",
+    "builtFile": "server/app/_global-error/page.js"
+  },
+  {
+    "url": "/_msw-tckb/[hash]",
+    "appPath": "/_msw-tckb/[hash]/route",
+    "kind": "route",
+    "builtFile": "server/app/_msw-tckb/[hash]/route.js"
+  },
+  {
+    "url": "/_not-found",
+    "appPath": "/_not-found/page",
+    "kind": "page",
+    "builtFile": "server/app/_not-found/page.js"
+  },
+  {
+    "url": "/api/__tck/v1/widgets/[hash]/bundle.tckb",
+    "appPath": "/api/__tck/v1/widgets/[hash]/bundle.tckb/route",
+    "kind": "route",
+    "builtFile": "server/app/api/__tck/v1/widgets/[hash]/bundle.tckb/route.js"
+  },
+  {
+    "url": "/api/__tck/v1/widgets/[hash]/widget.css",
+    "appPath": "/api/__tck/v1/widgets/[hash]/widget.css/route",
+    "kind": "route",
+    "builtFile": "server/app/api/__tck/v1/widgets/[hash]/widget.css/route.js"
+  },
+  {
+    "url": "/api/__tck/v1/widgets/[hash]/widget.mjs",
+    "appPath": "/api/__tck/v1/widgets/[hash]/widget.mjs/route",
+    "kind": "route",
+    "builtFile": "server/app/api/__tck/v1/widgets/[hash]/widget.mjs/route.js"
+  },
+  {
+    "url": "/api/__tck/v1/widgets/[hash]/widget.properties.css",
+    "appPath": "/api/__tck/v1/widgets/[hash]/widget.properties.css/route",
+    "kind": "route",
+    "builtFile": "server/app/api/__tck/v1/widgets/[hash]/widget.properties.css/route.js"
+  },
+  {
+    "url": "/api/auth/[...all]",
+    "appPath": "/api/auth/[...all]/route",
+    "kind": "route",
+    "builtFile": "server/app/api/auth/[...all]/route.js"
+  },
+  {
+    "url": "/api/auth/desktop-session/callback",
+    "appPath": "/api/auth/desktop-session/callback/route",
+    "kind": "route",
+    "builtFile": "server/app/api/auth/desktop-session/callback/route.js"
+  },
+  {
+    "url": "/api/auth/desktop-session",
+    "appPath": "/api/auth/desktop-session/route",
+    "kind": "route",
+    "builtFile": "server/app/api/auth/desktop-session/route.js"
+  },
+  {
+    "url": "/api/auth/token",
+    "appPath": "/api/auth/token/route",
+    "kind": "route",
+    "builtFile": "server/app/api/auth/token/route.js"
+  },
+  {
+    "url": "/api/auth/userinfo",
+    "appPath": "/api/auth/userinfo/route",
+    "kind": "route",
+    "builtFile": "server/app/api/auth/userinfo/route.js"
+  },
+  {
+    "url": "/api/chat-file/[...path]",
+    "appPath": "/api/chat-file/[...path]/route",
+    "kind": "route",
+    "builtFile": "server/app/api/chat-file/[...path]/route.js"
+  },
+  {
+    "url": "/api/chat-image/[...path]",
+    "appPath": "/api/chat-image/[...path]/route",
+    "kind": "route",
+    "builtFile": "server/app/api/chat-image/[...path]/route.js"
+  },
+  {
+    "url": "/api/feature-flags",
+    "appPath": "/api/feature-flags/route",
+    "kind": "route",
+    "builtFile": "server/app/api/feature-flags/route.js"
+  },
+  {
+    "url": "/api/live-widgets/v1/widgets/[widgetId]/regenerate",
+    "appPath": "/api/live-widgets/v1/widgets/[widgetId]/regenerate/route",
+    "kind": "route",
+    "builtFile": "server/app/api/live-widgets/v1/widgets/[widgetId]/regenerate/route.js"
+  },
+  {
+    "url": "/api/live-widgets/v1/widgets/[widgetId]",
+    "appPath": "/api/live-widgets/v1/widgets/[widgetId]/route",
+    "kind": "route",
+    "builtFile": "server/app/api/live-widgets/v1/widgets/[widgetId]/route.js"
+  },
+  {
+    "url": "/api/public/android-apk-download",
+    "appPath": "/api/public/android-apk-download/route",
+    "kind": "route",
+    "builtFile": "server/app/api/public/android-apk-download/route.js"
+  },
+  {
+    "url": "/api/public/dingtalk/cli-access-request/[operation]",
+    "appPath": "/api/public/dingtalk/cli-access-request/[operation]/route",
+    "kind": "route",
+    "builtFile": "server/app/api/public/dingtalk/cli-access-request/[operation]/route.js"
+  },
+  {
+    "url": "/api/public/ios-early-access/status",
+    "appPath": "/api/public/ios-early-access/status/route",
+    "kind": "route",
+    "builtFile": "server/app/api/public/ios-early-access/status/route.js"
+  },
+  {
+    "url": "/api/public/registration-waitlist",
+    "appPath": "/api/public/registration-waitlist/route",
+    "kind": "route",
+    "builtFile": "server/app/api/public/registration-waitlist/route.js"
+  },
+  {
+    "url": "/api/recordings/[captureId]/segments",
+    "appPath": "/api/recordings/[captureId]/segments/route",
+    "kind": "route",
+    "builtFile": "server/app/api/recordings/[captureId]/segments/route.js"
+  },
+  {
+    "url": "/api/today-pages/v2/batches/[batchId]/read",
+    "appPath": "/api/today-pages/v2/batches/[batchId]/read/route",
+    "kind": "route",
+    "builtFile": "server/app/api/today-pages/v2/batches/[batchId]/read/route.js"
+  },
+  {
+    "url": "/api/today-pages/v2/batches/[batchId]",
+    "appPath": "/api/today-pages/v2/batches/[batchId]/route",
+    "kind": "route",
+    "builtFile": "server/app/api/today-pages/v2/batches/[batchId]/route.js"
+  },
+  {
+    "url": "/api/today-pages/v2/batches",
+    "appPath": "/api/today-pages/v2/batches/route",
+    "kind": "route",
+    "builtFile": "server/app/api/today-pages/v2/batches/route.js"
+  },
+  {
+    "url": "/api/today-pages/v2/briefs/[briefId]/enabled",
+    "appPath": "/api/today-pages/v2/briefs/[briefId]/enabled/route",
+    "kind": "route",
+    "builtFile": "server/app/api/today-pages/v2/briefs/[briefId]/enabled/route.js"
+  },
+  {
+    "url": "/api/today-pages/v2/briefs/[briefId]/preference",
+    "appPath": "/api/today-pages/v2/briefs/[briefId]/preference/route",
+    "kind": "route",
+    "builtFile": "server/app/api/today-pages/v2/briefs/[briefId]/preference/route.js"
+  },
+  {
+    "url": "/api/today-pages/v2/briefs/[briefId]/schedule",
+    "appPath": "/api/today-pages/v2/briefs/[briefId]/schedule/route",
+    "kind": "route",
+    "builtFile": "server/app/api/today-pages/v2/briefs/[briefId]/schedule/route.js"
+  },
+  {
+    "url": "/api/today-pages/v2/briefs/generate",
+    "appPath": "/api/today-pages/v2/briefs/generate/route",
+    "kind": "route",
+    "builtFile": "server/app/api/today-pages/v2/briefs/generate/route.js"
+  },
+  {
+    "url": "/api/today-pages/v2/briefs/preferences",
+    "appPath": "/api/today-pages/v2/briefs/preferences/route",
+    "kind": "route",
+    "builtFile": "server/app/api/today-pages/v2/briefs/preferences/route.js"
+  },
+  {
+    "url": "/api/today-pages/v2/briefs",
+    "appPath": "/api/today-pages/v2/briefs/route",
+    "kind": "route",
+    "builtFile": "server/app/api/today-pages/v2/briefs/route.js"
+  },
+  {
+    "url": "/api/today-pages/v2/card-feedback/options",
+    "appPath": "/api/today-pages/v2/card-feedback/options/route",
+    "kind": "route",
+    "builtFile": "server/app/api/today-pages/v2/card-feedback/options/route.js"
+  },
+  {
+    "url": "/api/today-pages/v2/widgets/[widgetId]/adjust",
+    "appPath": "/api/today-pages/v2/widgets/[widgetId]/adjust/route",
+    "kind": "route",
+    "builtFile": "server/app/api/today-pages/v2/widgets/[widgetId]/adjust/route.js"
+  },
+  {
+    "url": "/api/today-pages/v2/widgets/[widgetId]/not-interested",
+    "appPath": "/api/today-pages/v2/widgets/[widgetId]/not-interested/route",
+    "kind": "route",
+    "builtFile": "server/app/api/today-pages/v2/widgets/[widgetId]/not-interested/route.js"
+  },
+  {
+    "url": "/api/today-pages/v2/widgets/[widgetId]/reports",
+    "appPath": "/api/today-pages/v2/widgets/[widgetId]/reports/route",
+    "kind": "route",
+    "builtFile": "server/app/api/today-pages/v2/widgets/[widgetId]/reports/route.js"
+  },
+  {
+    "url": "/api/token",
+    "appPath": "/api/token/route",
+    "kind": "route",
+    "builtFile": "server/app/api/token/route.js"
+  },
+  {
+    "url": "/api/widgets/v1/[hash]/bundle.tckb",
+    "appPath": "/api/widgets/v1/[hash]/bundle.tckb/route",
+    "kind": "route",
+    "builtFile": "server/app/api/widgets/v1/[hash]/bundle.tckb/route.js"
+  },
+  {
+    "url": "/api/widgets/v1/[hash]/widget.css",
+    "appPath": "/api/widgets/v1/[hash]/widget.css/route",
+    "kind": "route",
+    "builtFile": "server/app/api/widgets/v1/[hash]/widget.css/route.js"
+  },
+  {
+    "url": "/api/widgets/v1/[hash]/widget.mjs",
+    "appPath": "/api/widgets/v1/[hash]/widget.mjs/route",
+    "kind": "route",
+    "builtFile": "server/app/api/widgets/v1/[hash]/widget.mjs/route.js"
+  },
+  {
+    "url": "/api/widgets/v1/[hash]/widget.properties.css",
+    "appPath": "/api/widgets/v1/[hash]/widget.properties.css/route",
+    "kind": "route",
+    "builtFile": "server/app/api/widgets/v1/[hash]/widget.properties.css/route.js"
+  },
+  {
+    "url": "/api/ws/registry/devices",
+    "appPath": "/api/ws/registry/devices/route",
+    "kind": "route",
+    "builtFile": "server/app/api/ws/registry/devices/route.js"
+  },
+  {
+    "url": "/api/ws/ws-ticket",
+    "appPath": "/api/ws/ws-ticket/route",
+    "kind": "route",
+    "builtFile": "server/app/api/ws/ws-ticket/route.js"
+  },
+  {
+    "url": "/build-info.json",
+    "appPath": "/build-info.json/route",
+    "kind": "route",
+    "builtFile": "server/app/build-info.json/route.js"
+  },
+  {
+    "url": "/demo/notification-assets/[filename]",
+    "appPath": "/demo/notification-assets/[filename]/route",
+    "kind": "route",
+    "builtFile": "server/app/demo/notification-assets/[filename]/route.js"
+  },
+  {
+    "url": "/monitoring",
+    "appPath": "/monitoring/route",
+    "kind": "route",
+    "builtFile": "server/app/monitoring/route.js"
+  },
+  {
+    "url": "/open-app",
+    "appPath": "/open-app/route",
+    "kind": "route",
+    "builtFile": "server/app/open-app/route.js"
+  }
+]

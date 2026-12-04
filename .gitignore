@@ -1,0 +1,30 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+# runtime data / secrets
+.env
+.env.*
+!.env.example
+.secrets/
+local-backend/data/
+local-backend/assets/
+local-backend/*.log
+wechat-bridge/*.env
+wechat-bridge/*.log
+*.log
+
+# build output / extracted runtime
+dist/
+.recovered/
+dev-runtime/
+dev-runtime-remote/
+app-asar/
+web-prod/
+_backup/
+_tools/
+/recovery/
+
+# OS/editor
+.DS_Store
+Thumbs.db

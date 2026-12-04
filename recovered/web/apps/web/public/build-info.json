@@ -1,0 +1,12 @@
+{
+  "builtAt": "2026-11-27T11:06:22.470Z",
+  "commit": "63bdcb3901cf54f83828b8459e0d03cf70d3fed3",
+  "commitShort": "63bdcb3",
+  "desktopRuntimeBuildEnvironment": "prod",
+  "desktopRuntimeBuildId": "CRuF7P5OIbkbVw_t3GAzHCeTftjAgkIT",
+  "desktopRuntimeDeepLinkScheme": "today-cn",
+  "branch": "dev",
+  "dirty": false,
+  "appEnv": "production",
+  "vercelEnv": "production"
+}

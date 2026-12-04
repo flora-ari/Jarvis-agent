@@ -1,0 +1,26 @@
+# Today AI
+
+> Official Today AI downloads and browser extension installation links.
+
+These links are for the international edition of Today AI. Choose the edition that matches the user's account.
+All links below can be read without JavaScript, browser detection, or signing in. The downloads page may show different options depending on the browser and device.
+
+## Downloads
+
+- [Downloads page](https://today.ai/downloads): All supported platforms and installation options.
+- [macOS Apple Silicon (arm64)](https://releases.today.ai/apps/today/macos/latest/today-macos-arm64.dmg): Latest stable desktop installer.
+- [macOS Intel (x86_64)](https://releases.today.ai/apps/today/macos/latest/today-macos-x86_64.dmg): Latest stable desktop installer.
+- [Windows x64](https://releases.today.ai/apps/today/desktop/windows/latest/today-windows-x64.exe): Latest stable desktop installer.
+- [Windows ARM64](https://releases.today.ai/apps/today/desktop/windows/latest/today-windows-arm64.exe): Latest stable desktop installer.
+- [Linux x64 (AppImage)](https://releases.today.ai/apps/today/desktop/linux/latest/today-linux-x64.AppImage): Latest stable desktop installer.
+- [Linux ARM64 (AppImage)](https://releases.today.ai/apps/today/desktop/linux/latest/today-linux-arm64.AppImage): Latest stable desktop installer.
+- [iOS](https://link.today.ai/cp-j1Lxmlj): Open the official mobile app download page.
+- [Android](https://link.today.ai/cp-j1Lxmlj): Open the official mobile app download page.
+
+## Browser extension
+
+The Today AI browser extension connects a desktop browser to Today AI. Desktop Google Chrome and Microsoft Edge use the same extension. Mobile browsers are not supported.
+
+- [Chrome Web Store](https://chromewebstore.google.com/detail/today-ai/adhckffghihcelhbpgbkbepmlhcmofjc): Install the Today AI browser extension in desktop Chrome or Edge.
+- [Browser extension ZIP](https://releases.today.ai/apps/today/browser-extension/latest/today-extension-chrome.zip): Download the extension for manual installation. Unzip it, open chrome://extensions or edge://extensions, enable Developer mode, choose Load unpacked, and select the extracted extension folder.
+- [Browser extension installation guide](https://today.ai/thanks?platform=browserExtension): Manual installation instructions.

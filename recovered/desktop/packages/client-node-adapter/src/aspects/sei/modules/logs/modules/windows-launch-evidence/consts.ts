@@ -1,0 +1,35 @@
+
+const WINDOWS_LAUNCH_EVIDENCE_ID = 'desktop_windows_launch_evidence';
+const WINDOWS_LAUNCH_EVIDENCE_MAX_BYTES = 32 * 1024;
+const WINDOWS_LAUNCH_EVIDENCE_MAX_EVENTS = 8;
+const WINDOWS_LAUNCH_EVIDENCE_REVISIONS = [
+    'initial',
+    'final',
+    'replayed'
+];
+const WINDOWS_LAUNCH_EVIDENCE_MAX_RECORDS = 4;
+/** Node system-error labels only; unknown strings may contain application or user data. */ const WINDOWS_LAUNCH_EVIDENCE_ERROR_CODES = [
+    'EACCES',
+    'EAGAIN',
+    'EBADF',
+    'EBUSY',
+    'ECONNRESET',
+    'EEXIST',
+    'EINVAL',
+    'EIO',
+    'EMFILE',
+    'ENFILE',
+    'ENOENT',
+    'ENOEXEC',
+    'ENOMEM',
+    'ENOTDIR',
+    'EPERM',
+    'EPIPE',
+    'ESRCH',
+    'ETIMEDOUT',
+    'UNKNOWN'
+];
+
+;
+
+export { WINDOWS_LAUNCH_EVIDENCE_ID, WINDOWS_LAUNCH_EVIDENCE_MAX_BYTES, WINDOWS_LAUNCH_EVIDENCE_MAX_EVENTS, WINDOWS_LAUNCH_EVIDENCE_REVISIONS, WINDOWS_LAUNCH_EVIDENCE_MAX_RECORDS, WINDOWS_LAUNCH_EVIDENCE_ERROR_CODES };

@@ -1,0 +1,8 @@
+// RECOVERED PAGE (skeleton)
+// URL: /memories/[...id]
+// Original file: src/app/(app)/(main-app)/(opal)/memories/[...id]/page.tsx
+// Client implementation: .recovered/static/chunks (minified, content-hashed)
+// Server implementation: .recovered/server/app/(app)/(main-app)/(opal)/memories/[...id]/page.js
+export default function Page() {
+  return null
+}

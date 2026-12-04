@@ -1,0 +1,6 @@
+
+const LEGACY_TRANSPORT_HOSTNAME = '127.0.0.1';
+
+;
+
+export { LEGACY_TRANSPORT_HOSTNAME };
