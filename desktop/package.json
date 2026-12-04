@@ -1,0 +1,53 @@
+{
+  "name": "today-desktop-cn",
+  "version": "1.28.1",
+  "private": true,
+  "description": "Today desktop client for Linux, macOS, and Windows.",
+  "homepage": "https://today.ai",
+  "license": "UNLICENSED",
+  "author": { "name": "Today AI", "email": "support@today.ai" },
+  "type": "module",
+  "main": "dist/app/main/index.js",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs && electron .",
+    "prepare:runtime": "node scripts/prepare-runtime.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@inversifyjs/binding-decorators": "3.0.1",
+    "@opentelemetry/api": "1.9.1",
+    "@opentelemetry/context-async-hooks": "2.5.0",
+    "@opentelemetry/core": "2.5.0",
+    "@opentelemetry/instrumentation": "^0.57.1",
+    "@opentelemetry/resources": "2.5.0",
+    "@opentelemetry/sdk-trace-base": "2.5.0",
+    "@opentelemetry/semantic-conventions": "1.40.0",
+    "@sentry/core": "10.42.0",
+    "@sentry/node": "10.42.0",
+    "@sentry/node-core": "10.42.0",
+    "archiver": "8.0.0",
+    "electron-updater": "6.8.9",
+    "eventemitter3": "5.0.4",
+    "inversify": "8.2.3",
+    "lodash-es": "4.18.1",
+    "motion-dom": "12.38.0",
+    "posthog-node": "5.48.1",
+    "reflect-metadata": "0.2.2",
+    "set-cookie-parser": "3.1.0",
+    "tslib": "2.8.1",
+    "undici": "7.30.1",
+    "vscode-jsonrpc": "9.0.1",
+    "yaml": "2.8.3",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "electron": "43.8.3",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.6.0"
+  },
+  "todayDesktopUpdateEnabled": true,
+  "todayDesktopBuild": "2000315",
+  "todayDesktopDefaultEnvironment": "prod",
+  "todayDesktopReleaseRegion": "cn"
+}

@@ -7,16 +7,16 @@ node_modules/
 .env.*
 !.env.example
 .secrets/
-local-backend/data/
-local-backend/assets/
-local-backend/*.log
+server/data/
+server/assets/
+server/*.log
 wechat-bridge/*.env
 wechat-bridge/*.log
 *.log
 
 # build output / extracted runtime
 dist/
-.recovered/
+web/apps/web/.runtime/
 dev-runtime/
 dev-runtime-remote/
 app-asar/
